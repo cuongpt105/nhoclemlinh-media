@@ -15,13 +15,13 @@ Lập ngày 29/12/2026 từ số liệu thật của trang và một đêm nghi�
 | File | Chủ đề |
 |---|---|
 | `00_boi_canh.md`, `00b_bo_sung_du_lieu.md` | Số liệu gốc của trang, ràng buộc của chủ trang, kiểm tra người theo dõi và người chưa theo dõi |
-| `01b_thuat_toan_reels.md` | Cách Facebook đếm lượt xem và xếp hạng Reels năm 2026 |
+| `01b_thuat_toan_reels.md`, `01_thuat_toan_reels.md` | Cách Facebook đếm lượt xem và xếp hạng Reels năm 2026. Bản `01` là bản nghiên cứu độc lập thứ hai, xong sau khi báo cáo đã viết; kết luận chính trùng nhau |
 | `02_chuyen_doi_follow.md` | Đòn bẩy miễn phí để đổi người xem thành follow |
 | `03_thi_truong_viet_nam.md` | Thị trường Việt Nam, chủ đề phụ huynh hay chia sẻ, lịch mùa vụ |
 | `04_kich_cam_va_y_tuong.md` | Nguyên tắc hài không lời và 74 ý tưởng ban đầu (đã được `kich-ban-va-prompt.md` thay) |
 | `05b_san_xuat_mien_phi.md` | Google Flow và các công cụ miễn phí, luật viết prompt, hậu kỳ |
 | `06_dinh_dang_va_moc_so_sanh.md` | Định dạng ngoài video, mốc so sánh, thiết kế thí nghiệm |
-| `07b_chinh_sach_va_rui_ro.md` | Nhãn AI của Meta, luật Việt Nam, trẻ em trên màn hình, điều khoản công cụ |
+| `07b_chinh_sach_va_rui_ro.md`, `07_chinh_sach_va_rui_ro.md` | Nhãn AI của Meta, luật Việt Nam, trẻ em trên màn hình, điều khoản công cụ. Bản `07` xong sau khi báo cáo đã viết và bổ sung: Graph API v27 có thể gắn nhãn AI khi sửa bài đã đăng, Meta không đọc dấu SynthID của Google, các mẫu trả lời khi người xem hỏi có phải AI không |
 | `08_kiem_chung.md` | Kiểm chứng lại 16 nhận định quan trọng nhất |
 | `09_phan_bien_va_ke_hoach_kpi.md`, `09_mo_phong_kpi.py` | Phản biện, mô phỏng xác suất đạt KPI, lịch vận hành, quy tắc quyết định |
 | `11_phan_bien_huong_khac.md` | Phản biện hướng clip câm và các hướng thay thế |
