@@ -22,7 +22,19 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 - **360p giá 1 tín dụng mỗi giây.** Flow tự đề nghị "Omni 1.2 Flash at 360p for 4s (4 credits)". Bản 360p ra khung 360x640.
 - **Bản nháp "Ra-đa bánh" 4 giây, 360p (4 tín dụng).** Ba mở nắp hộp đúng kịch bản, Bông nằm yên tại chỗ. Điểm hỏng: Út quay đầu sang ngang và Bông nhìn Út chứ không ai nhìn lên hộp, vì hộp bánh nằm phía sau lưng Út. Sửa cho bản 720p: viết rõ "turn their heads and look up over their shoulders at the box".
 
+### Đã kiểm tận tay trên Facebook: nhãn AI (sáng 29/12)
+
+- **22 trên 22 Reel người thật đã có sẵn nhãn "Nội dung AI"** dưới tên Trang. Không cần gắn bù cho Reel cũ.
+- Reel duy nhất không có nhãn là bản hoạt hình vẽ bằng code "Út khiếu nại Ba" (28/12). Bản này không phải hình ảnh giống thật nên không thuộc diện bắt buộc.
+- **Nhãn cũ không đến từ dữ liệu trong file.** File gốc Higgsfield (`27.mp4`) và bản gọn (`ai-27-gon.mp4`) không mang dấu C2PA hay SynthID. Vậy nhãn có được là do chủ trang bật lúc đăng, hoặc do Meta tự nhận diện. Chưa biết là cái nào.
+- Clip tạo bằng Flow thì có sẵn C2PA và SynthID trong file, nên nhiều khả năng Meta tự gắn nhãn.
+- **Chưa có Reel người thật nào từng đăng qua Windsor.** Lịch sử Windsor chỉ có 2 lượt đăng Reel, đều là bản không giống thật. Reel 27 tối 29/12 là phép thử đầu tiên: đăng qua Windsor, file không có dấu AI.
+- **Chưa tìm ra nút bật nhãn AI cho Reel đã đăng trên web.** Đã thử ba đường: menu "..." của Reel khi dùng trang cá nhân (không có mục Chỉnh sửa), màn "Chỉnh sửa bài viết đã đăng" trong Meta Business Suite (chỉ sửa được chữ, vị trí, thử nghiệm A/B), và đường dẫn bài viết (tự nhảy về trình xem Reel). Chưa thử chuyển sang dùng Facebook với tư cách Trang, vì việc đó đổi danh tính đang dùng trong Chrome của chủ trang. Không sửa gì trên bài nào.
+- Windsor không có tham số bật nhãn AI khi đăng Reel.
+
+**Cách làm từ nay:** sau mỗi Reel đăng qua Windsor, kiểm dòng "Nội dung AI" trong vòng 15 phút. Thiếu nhãn thì nhờ chủ trang bật trên điện thoại (mở Reel, Chỉnh sửa, bật nhãn AI). Đã hẹn lượt kiểm 20:10 ngày 29/12 cho Reel 27.
+
 ### Việc còn treo
 
-- Chrome của chủ trang chưa đăng nhập Facebook, nên chưa thử được nhãn AI. Chờ chủ trang đăng nhập.
+- Hỏi chủ trang: hồi đăng 22 Reel cũ, anh có tự bật công tắc nhãn AI không, hay Facebook tự gắn?
 - Các tác vụ hẹn giờ đăng bài đang gắn với laptop cá nhân; laptop tắt lúc đến giờ thì việc đăng có thể bị hoãn tới khi laptop bật lại.
