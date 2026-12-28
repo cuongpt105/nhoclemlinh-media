@@ -8,6 +8,7 @@ Lập ngày 29/12/2026 từ số liệu thật của trang và một đêm nghi�
 |---|---|---|
 | `ke-hoach-tang-truong.md` | Kết luận, 7 quyết định cần chủ trang trả lời, kế hoạch từng ngày, quy tắc quyết định, chính sách và rủi ro, phụ lục số liệu | Chủ trang đọc mục 1; trợ lý dùng cả file |
 | `kich-ban-va-prompt.md` | Biên tập ngân hàng ý tưởng, Top 25, 12 clip đầu kèm prompt tiếng Anh và caption, 3 series, lịch mùa vụ đến Tết, phong cách nhà | Trợ lý khi tạo clip; chủ trang khi duyệt ý |
+| `quyet-dinh-va-nhat-ky.md` | Quyết định chủ trang đã chốt và những điều đã kiểm tận tay, mục mới nhất ở trên cùng | Trợ lý đọc đầu mỗi phiên |
 | `ghi-chu/` | Ghi chú nghiên cứu gốc (phần lớn bằng tiếng Anh) và mã mô phỏng KPI | Tra cứu khi cần nguồn hoặc chạy lại dự báo |
 
 ## Sơ đồ `ghi-chu/`
