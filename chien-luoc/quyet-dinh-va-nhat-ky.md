@@ -26,6 +26,14 @@ Chủ trang cho phép chia sẻ Reel của Trang vào các nhóm hài anh đã t
 - **Nhịp đăng nhóm, chủ trang chốt chiều 29/12:** mỗi ngày 4 đến 5 bài đăng thẳng vào nhóm và 5 bình luận ở 5 nhóm khác nhau. Mỗi nhóm tối đa một bài mỗi ngày, không đăng cùng một bài vào hai nhóm trong ngày. Mỗi tối gửi chủ trang duyệt một lượt cho hôm sau.
 - 29/12 lúc 18:40: hai bài gửi vào Hội Meme (bài chia sẻ Reel 27 và ảnh ghép hai khung) vẫn chờ quản trị viên duyệt sau 7 giờ.
 - Lượt đầu chờ duyệt (cho 30/12): `cho-duyet/do-27-tim-3-diem-khac.jpg` (ảnh đố, khác ở màu áo Ba, màu xe, con vịt), `cho-duyet/anh-27-bi-con-ban-dung.jpg`, hai bài chữ, năm bình luận.
+- 29/12 khoảng 19:15 đến 19:30, chủ trang đã duyệt lượt đầu ("Ok tôi đồng ý"). Kết quả năm bình luận dưới tên Trang:
+  - Có Con Vui Thấy Bà: đã lên, dưới bài hỏi kinh nghiệm khủng hoảng tuổi lên 2 (lúc gửi duyệt trợ lý ghi nhầm là tuổi lên 3; câu bình luận không nhắc tuổi nên vẫn khớp).
+  - Hài Bất Chấp: đã lên, dưới ảnh đố R N Á U H A G.
+  - ĐỐ VUI - HÀI HƯỚC: đã lên, dưới ảnh ghép 14 ô chữ thành câu ca dao.
+  - Hội Meme video hài bựa: **bị nhóm tự động từ chối** ngay sau khi gửi. Thông báo của Facebook: bình luận bị từ chối tự động dựa trên một số tiêu chí của nhóm, hãy liên hệ quản trị viên hoặc thử lại lúc khác. Không gửi lại, không đổi câu chữ để lách. Nhiều khả năng đây cũng là lý do hai bài gửi vào nhóm này chưa được duyệt.
+  - VUI CƯỜI XẢ STRESS: **chưa đăng**. Không tìm lại được bài ảnh đố C Ứ T B Ự C đã chọn lúc 18:40; trong nhóm chỉ còn một bài cùng câu đố từ 24/10, ảnh khác, nên câu bình luận đã duyệt không còn khớp.
+- Bài học: khi gửi duyệt bình luận phải ghi kèm đường dẫn bài gốc, vì bảng tin nhóm đổi liên tục và ô tìm kiếm của nhóm không đọc được chữ trong ảnh.
+- Đã hẹn giờ ba bài mới cho 30/12, đúng nguyên văn đã duyệt: 07:30 ảnh đố vào VUI CƯỜI XẢ STRESS; 12:15 bài chữ vào Hài Bất Chấp; 19:30 ảnh vào Hài Vui Cười. Bài chữ 12:00 vào Hội Meme giữ nguyên lịch cũ. Các giờ này cần laptop bật và Chrome mở.
 - **Cách viết bình luận (chủ trang góp ý 29/12):** không dùng dấu ngoặc kép, vì khó đọc và dễ bị nhận ra là AI viết. Viết ngắn, đời thường, như người thật bình luận.
 - Nguyên tắc: mỗi Reel chia sẻ một lần cho mỗi nhóm. Bình luận vào bài của người khác thì gửi chủ trang duyệt câu chữ trước, không viết lời mời follow.
 - Ghi chú: trong 21 nhóm Trang đã tham gia có nhiều nhóm "tương tác chéo", "follow to follow". Follow từ các nhóm này thường không xem bài, kéo tỷ lệ người theo dõi thật sự xem Reel xuống.
