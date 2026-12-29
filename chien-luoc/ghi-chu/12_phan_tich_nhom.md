@@ -46,3 +46,31 @@ Ngày đo: 29/12/2026, khoảng 11 giờ. Người đo: trợ lý, đọc trực
 - **Có Con Vui Thấy Bà**: chỉ bình luận vào bài của nhóm, vì bài của người ngoài gần như không được lên.
 - Bỏ ba nhóm chết (HÀI HƯỚC VUI CƯỜI, Mẹ và Bé, TÂM SỰ MẸ VÀ BÉ). Hài Vui Cười chỉ thử ảnh đố nếu còn thời gian.
 - Điều chưa biết: bài đăng dưới tên Trang trong nhóm có kéo được người vào theo dõi Trang hay không. Cần đo bằng 3 đến 5 bài thử rồi mới làm đều.
+
+## Bổ sung trưa 29/12: bảy nhóm hài chủ trang mới tham gia
+
+Cùng cách đo, mỗi nhóm 46 đến 58 bài.
+
+| Nhóm | Thành viên | Số bài đo | Ảnh (trung vị thích / bình luận) | Reel chia sẻ | Bài nổi nhất | Nhận định |
+|---|---|---|---|---|---|---|
+| Hài Bất Chấp | 92 nghìn | 46 | 17 bài, 2 / 0 | 23 bài, 0 / 0 | Video tải thẳng 18 thích, 12 bình luận. Bài chữ dạng câu hỏi: trung vị 12 bình luận | Còn sống. Hợp bài chữ dạng câu hỏi và video tải thẳng |
+| VUI CƯỜI XẢ STRESS | 182 nghìn | 46 | 42 bài, 1 / 0 | không có | Ảnh đố 71 thích, 367 bình luận; ảnh đố 33 thích, 157 bình luận | Chỉ ảnh đố có người chơi, nhưng khi trúng thì rất nhiều bình luận |
+| ĐỐ VUI - HÀI HƯỚC | 97 nghìn | 49 | 40 bài, 1 / 0 | 8 bài, 0 / 0 | Ảnh đố 11 thích, 29 bình luận; 5 thích, 28 bình luận | Ảnh đố đều đặn 18 đến 29 bình luận |
+| CƯỜI CHO NÓ KHOẺ | 37 nghìn | 46 | 20 bài, 1 / 0 | 24 bài, 0 / 0 | Ảnh đố chọn số 11 thích, 103 bình luận | Yếu, thỉnh thoảng một ảnh đố trúng |
+| CƯỜI VUI MỖI NGÀY | 177 nghìn | 51 | 21 bài, 1 / 0 | 25 bài, 0 / 0 | Ảnh đố 6 thích, 10 bình luận | Gần như chết |
+| Vui Mỗi Ngày 1 | 56 nghìn | 52 | 40 bài, 0 / 0 | 10 bài, 0 / 0 | 6 thích | Chết |
+| Giải Trí - Hài Hước - Vui Vẻ | 40 nghìn | 58 | 11 bài, 0 / 0 | 40 bài, 0 / 0 | Một video cũ từ tháng 6 được 19.700 thích, còn lại 0 | Chết |
+
+## Xếp hạng cả 13 nhóm
+
+- **Hạng 1, có tương tác thật:** Hội Meme video hài bựa (đăng thẳng), Có Con Vui Thấy Bà (chỉ bình luận).
+- **Hạng 2, có người chơi nếu đúng dạng bài:** Hài Bất Chấp, VUI CƯỜI XẢ STRESS, ĐỐ VUI - HÀI HƯỚC, CƯỜI CHO NÓ KHOẺ, Hài Vui Cười.
+- **Hạng 3, không đáng công:** CƯỜI VUI MỖI NGÀY, Vui Mỗi Ngày 1, HÀI HƯỚC VUI CƯỜI, Giải Trí - Hài Hước - Vui Vẻ, Mẹ và Bé, TÂM SỰ MẸ VÀ BÉ.
+
+## Quy luật chung trên cả 13 nhóm
+
+- Reel chia sẻ lại: trung vị 0 lượt thích ở mọi nhóm, không có ngoại lệ.
+- Nhóm lớn kiểu meme: ảnh hoặc video đời thường kèm chú thích rất ngắn được nhiều lượt thích nhất.
+- Nhóm nhỏ: gần như chỉ **ảnh đố** kéo được bình luận (đoán thành ngữ, ghép chữ, tìm điểm lạ, chọn số mấy). Bài trúng được 100 đến 367 bình luận dù chỉ vài chục lượt thích.
+- Bài chữ dạng câu hỏi ngắn kéo bình luận tốt ở Hội Meme và Hài Bất Chấp.
+- Nhiều ảnh đố mang nhãn "Nội dung AI" và vẫn được duyệt, vẫn có người chơi.
