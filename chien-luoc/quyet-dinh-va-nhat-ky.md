@@ -4,6 +4,36 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 29/12/2026
 
+### Quy tắc mới của chủ trang (sáng 29/12)
+
+- **Mọi bài làm bằng AI bắt buộc có nhãn AI.** Chủ trang vẫn tự bật công tắc này mỗi lần đăng; trợ lý đăng thay thì cũng phải bật.
+- Sau khi Reel lên: bình luận dưới tên Trang và gắn "@người theo dõi" để báo có bài mới.
+- Chủ trang muốn trợ lý đi theo dõi và bình luận dạo ở các bài hài cùng chủ đề. Chưa làm; cần chủ trang duyệt cách làm và câu chữ trước.
+
+### Cách đăng Reel có nhãn AI (đã làm được, dùng từ nay)
+
+- **Windsor và Meta Business Suite đều KHÔNG có công tắc nhãn AI.** Không đăng Reel người thật qua hai đường này nữa.
+- Đường đúng: Chrome của chủ trang, chuyển Facebook sang dùng với tư cách Trang, vào `facebook.com/reels/create`, tải video, viết mô tả, bấm Tiếp, bật "Thêm nhãn AI", bấm "Lên lịch", chọn ngày giờ, bấm "Lên lịch đăng bài". Công tắc mặc định tắt, kể cả với clip Flow có sẵn C2PA.
+- Facebook tự đăng đúng giờ, không cần laptop bật lúc đó. Lịch chỉ đặt được xa tối đa khoảng 29 ngày.
+- File lớn hơn 3,8 MB: cắt thành mảnh 3,6 MB, đưa từng mảnh vào một ô chọn file phụ trong trang, ghép lại bằng JavaScript, đối chiếu SHA-256 với file gốc rồi mới gán vào ô chọn file của Facebook.
+- Sau khi lên lịch xong một Reel thì tắt tác vụ hẹn giờ Windsor tương ứng để khỏi đăng trùng.
+
+### Tình trạng các Reel (cập nhật 07:40 ngày 29/12)
+
+| Reel | Tình trạng |
+|---|---|
+| 27 "Bông ăn đó Mẹ" | **Đã lên lúc 06:53 ngày 29/12**, ngoài kế hoạch (xem sự cố bên dưới). Đang có nhãn "Nội dung AI". Đã bình luận gắn "@người theo dõi" |
+| 27, bản trùng | Còn một bản đã lên lịch 20:00 ngày 29/12 (có nhãn AI). **Phải hủy trước 20:00**, đang chờ chủ trang đồng ý xóa |
+| "Ba ngủ gật" | Đã lên lịch 20:00 ngày 30/12, nhãn AI bật |
+| 28 "Ba mua, con tặng" | Đã lên lịch 20:00 ngày 1/1, nhãn AI bật |
+| 25, 26, 29 | **Chưa lên lịch.** Tác vụ Windsor của ba Reel này đã tắt. Cần lên lịch theo đường mới: 25 ngày 4/1, 26 ngày 7/1, 29 ngày 10/1 |
+
+### Sự cố sáng 29/12: Reel 27 lên sớm
+
+- Trong lúc tìm công tắc nhãn AI, trợ lý đã tải Reel 27 vào trình tạo thước phim của Meta Business Suite và để bản nháp mở ở bước cuối, lựa chọn mặc định là "Chia sẻ ngay".
+- Reel được đăng từ bản nháp đó lúc 06:53. Theo nhật ký thao tác, trợ lý không bấm nút "Chia sẻ" ở tab đó, nên chưa rõ nút được bấm thế nào. Lỗi gốc vẫn là để bản nháp mở thay vì hủy ngay.
+- Bài học: thử nghiệm giao diện đăng bài thì dùng file thử và hủy bản nháp ngay khi xem xong; không để bản nháp thật nằm ở bước cuối.
+
 ### Bảy quyết định (trả lời cho mục 1 của `ke-hoach-tang-truong.md`)
 
 | # | Câu hỏi | Trả lời của chủ trang | Hệ quả |
@@ -36,5 +66,5 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ### Việc còn treo
 
-- Hỏi chủ trang: hồi đăng 22 Reel cũ, anh có tự bật công tắc nhãn AI không, hay Facebook tự gắn?
+- (Đã trả lời 29/12: chủ trang tự bật nhãn AI mỗi lần đăng.)
 - Các tác vụ hẹn giờ đăng bài đang gắn với laptop cá nhân; laptop tắt lúc đến giờ thì việc đăng có thể bị hoãn tới khi laptop bật lại.
