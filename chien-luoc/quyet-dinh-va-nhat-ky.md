@@ -18,6 +18,7 @@ Chủ trang cho phép chia sẻ Reel của Trang vào các nhóm hài anh đã t
 | Mẹ và Bé | 104 nghìn thành viên, khoảng 60 bài mỗi ngày | Trang đã là thành viên. Nhóm chia sẻ kinh nghiệm nuôi con. Chỉ bình luận, không chia sẻ Reel |
 
 - 29/12: đã chia sẻ Reel 27 vào ba nhóm hài (Hài Vui Cười, Hội Meme video hài bựa, HÀI HƯỚC VUI CƯỜI), lời dẫn lấy từ chú thích đã duyệt. Cả ba đang chờ quản trị viên nhóm duyệt.
+- 29/12: đã đăng ba bình luận dưới tên Trang trong nhóm Có Con Vui Thấy Bà (ba bài đăng ngày 28/12), câu chữ chủ trang đã duyệt.
 - **Cách viết bình luận (chủ trang góp ý 29/12):** không dùng dấu ngoặc kép, vì khó đọc và dễ bị nhận ra là AI viết. Viết ngắn, đời thường, như người thật bình luận.
 - Nguyên tắc: mỗi Reel chia sẻ một lần cho mỗi nhóm. Bình luận vào bài của người khác thì gửi chủ trang duyệt câu chữ trước, không viết lời mời follow.
 - Ghi chú: trong 21 nhóm Trang đã tham gia có nhiều nhóm "tương tác chéo", "follow to follow". Follow từ các nhóm này thường không xem bài, kéo tỷ lệ người theo dõi thật sự xem Reel xuống.
