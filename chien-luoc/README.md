@@ -26,6 +26,7 @@ Lập ngày 29/12/2026 từ số liệu thật của trang và một đêm nghi�
 | `08_kiem_chung.md` | Kiểm chứng lại 16 nhận định quan trọng nhất |
 | `09_phan_bien_va_ke_hoach_kpi.md`, `09_mo_phong_kpi.py` | Phản biện, mô phỏng xác suất đạt KPI, lịch vận hành, quy tắc quyết định |
 | `11_phan_bien_huong_khac.md` | Phản biện hướng clip câm và các hướng thay thế |
+| `12_phan_tich_nhom.md` | Đo sáu nhóm Facebook ngày 29/12: loại bài nào được thích và bình luận nhiều, nhóm nào đáng đăng |
 
 ## Lưu ý khi dùng
 

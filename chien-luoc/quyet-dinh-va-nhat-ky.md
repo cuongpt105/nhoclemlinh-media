@@ -19,6 +19,7 @@ Chủ trang cho phép chia sẻ Reel của Trang vào các nhóm hài anh đã t
 
 - 29/12: đã chia sẻ Reel 27 vào ba nhóm hài (Hài Vui Cười, Hội Meme video hài bựa, HÀI HƯỚC VUI CƯỜI), lời dẫn lấy từ chú thích đã duyệt. Cả ba đang chờ quản trị viên nhóm duyệt.
 - 29/12: đã đăng ba bình luận dưới tên Trang trong nhóm Có Con Vui Thấy Bà (ba bài đăng ngày 28/12), câu chữ chủ trang đã duyệt.
+- 29/12: đã đo sáu nhóm, kết quả ở `ghi-chu/12_phan_tich_nhom.md`. Kết luận: reel chia sẻ gần như không ai xem; đăng thẳng ảnh hoặc video kèm chú thích rất ngắn mới có tương tác; chỉ Hội Meme video hài bựa đáng đăng. Trình đăng bài của nhóm trên web không có công tắc nhãn AI.
 - **Cách viết bình luận (chủ trang góp ý 29/12):** không dùng dấu ngoặc kép, vì khó đọc và dễ bị nhận ra là AI viết. Viết ngắn, đời thường, như người thật bình luận.
 - Nguyên tắc: mỗi Reel chia sẻ một lần cho mỗi nhóm. Bình luận vào bài của người khác thì gửi chủ trang duyệt câu chữ trước, không viết lời mời follow.
 - Ghi chú: trong 21 nhóm Trang đã tham gia có nhiều nhóm "tương tác chéo", "follow to follow". Follow từ các nhóm này thường không xem bài, kéo tỷ lệ người theo dõi thật sự xem Reel xuống.
