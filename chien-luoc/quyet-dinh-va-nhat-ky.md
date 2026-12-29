@@ -23,6 +23,9 @@ Chủ trang cho phép chia sẻ Reel của Trang vào các nhóm hài anh đã t
 - **Nhãn AI, chủ trang chốt 29/12:** chỉ bài đăng trên Trang Nhóc Lém Lỉnh mới bắt buộc bật nhãn AI. Bài đăng thẳng vào nhóm thì không cần. Trợ lý vẫn ưu tiên clip Flow (có sẵn dấu AI trong file) khi đăng nhóm, vì quy định của Facebook về video AI giống thật áp dụng cả trong nhóm.
 - **Mục đích đăng nhóm, chủ trang chốt 29/12:** quảng bá hình ảnh nhà Út lâu dài để người trong nhóm biết tới và tự tìm vào Trang. Lượt xem và lượt thích trong nhóm không tính cho Trang, và không đánh giá việc này theo từng ngày.
 - 29/12 khoảng 11:35: đã đăng bài thử 1 vào Hội Meme video hài bựa (ảnh `cho-duyet/meme-27-giu-bi-mat.jpg`, chú thích: Nhờ nhầm người rồi Ba ơi). Đang chờ quản trị viên nhóm duyệt. Bài thử 2 (bài chữ dạng Topic) hẹn 12:00 ngày 30/12. Bài thử 3 (video Reel 27 tải thẳng) chưa hẹn.
+- **Nhịp đăng nhóm, chủ trang chốt chiều 29/12:** mỗi ngày 4 đến 5 bài đăng thẳng vào nhóm và 5 bình luận ở 5 nhóm khác nhau. Mỗi nhóm tối đa một bài mỗi ngày, không đăng cùng một bài vào hai nhóm trong ngày. Mỗi tối gửi chủ trang duyệt một lượt cho hôm sau.
+- 29/12 lúc 18:40: hai bài gửi vào Hội Meme (bài chia sẻ Reel 27 và ảnh ghép hai khung) vẫn chờ quản trị viên duyệt sau 7 giờ.
+- Lượt đầu chờ duyệt (cho 30/12): `cho-duyet/do-27-tim-3-diem-khac.jpg` (ảnh đố, khác ở màu áo Ba, màu xe, con vịt), `cho-duyet/anh-27-bi-con-ban-dung.jpg`, hai bài chữ, năm bình luận.
 - **Cách viết bình luận (chủ trang góp ý 29/12):** không dùng dấu ngoặc kép, vì khó đọc và dễ bị nhận ra là AI viết. Viết ngắn, đời thường, như người thật bình luận.
 - Nguyên tắc: mỗi Reel chia sẻ một lần cho mỗi nhóm. Bình luận vào bài của người khác thì gửi chủ trang duyệt câu chữ trước, không viết lời mời follow.
 - Ghi chú: trong 21 nhóm Trang đã tham gia có nhiều nhóm "tương tác chéo", "follow to follow". Follow từ các nhóm này thường không xem bài, kéo tỷ lệ người theo dõi thật sự xem Reel xuống.
