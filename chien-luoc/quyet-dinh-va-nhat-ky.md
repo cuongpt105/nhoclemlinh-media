@@ -18,15 +18,21 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 - File lớn hơn 3,8 MB: cắt thành mảnh 3,6 MB, đưa từng mảnh vào một ô chọn file phụ trong trang, ghép lại bằng JavaScript, đối chiếu SHA-256 với file gốc rồi mới gán vào ô chọn file của Facebook.
 - Sau khi lên lịch xong một Reel thì tắt tác vụ hẹn giờ Windsor tương ứng để khỏi đăng trùng.
 
-### Tình trạng các Reel (cập nhật 07:40 ngày 29/12)
+### Tình trạng các Reel (cập nhật 08:05 ngày 29/12)
 
 | Reel | Tình trạng |
 |---|---|
-| 27 "Bông ăn đó Mẹ" | **Đã lên lúc 06:53 ngày 29/12**, ngoài kế hoạch (xem sự cố bên dưới). Đang có nhãn "Nội dung AI". Đã bình luận gắn "@người theo dõi" |
-| 27, bản trùng | Còn một bản đã lên lịch 20:00 ngày 29/12 (có nhãn AI). **Phải hủy trước 20:00**, đang chờ chủ trang đồng ý xóa |
+| 27 "Bông ăn đó Mẹ" | **Đã lên lúc 06:53 ngày 29/12**, ngoài kế hoạch (xem sự cố bên dưới). Chủ trang đã tự bật nhãn AI trên điện thoại. Đã bình luận gắn "@người theo dõi" |
+| 27, bản trùng | Bản lên lịch 20:00 ngày 29/12 đã xóa, chủ trang đồng ý |
 | "Ba ngủ gật" | Đã lên lịch 20:00 ngày 30/12, nhãn AI bật |
 | 28 "Ba mua, con tặng" | Đã lên lịch 20:00 ngày 1/1, nhãn AI bật |
-| 25, 26, 29 | **Chưa lên lịch.** Tác vụ Windsor của ba Reel này đã tắt. Cần lên lịch theo đường mới: 25 ngày 4/1, 26 ngày 7/1, 29 ngày 10/1 |
+| 25 "Bác sĩ nói nhỏ thôi" | Đã lên lịch 20:00 ngày 4/1, nhãn AI bật |
+| 26 "Đếm tới mười" | Đã lên lịch 20:00 ngày 7/1, nhãn AI bật |
+| 29 "Bụng Ba kêu gì?" | Đã lên lịch 20:00 ngày 10/1, nhãn AI bật |
+
+- Cả năm bản lên lịch đã đối chiếu với danh sách bài hẹn giờ của Trang. Toàn bộ tác vụ hẹn giờ đăng qua Windsor đã tắt.
+- Đã đặt năm tác vụ hẹn giờ lúc 20:05 các ngày 30/12, 1/1, 4/1, 7/1, 10/1: kiểm Reel đã lên và có nhãn AI, rồi bình luận gắn "@người theo dõi". Các tác vụ này cần laptop bật và Chrome mở.
+- Muốn dời ngày một Reel: vào Meta Business Suite, mục Nội dung, tab "Đã lên lịch".
 
 ### Sự cố sáng 29/12: Reel 27 lên sớm
 
