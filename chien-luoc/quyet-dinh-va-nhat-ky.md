@@ -34,6 +34,7 @@ Chủ trang cho phép chia sẻ Reel của Trang vào các nhóm hài anh đã t
   - VUI CƯỜI XẢ STRESS: **chưa đăng**. Không tìm lại được bài ảnh đố C Ứ T B Ự C đã chọn lúc 18:40; trong nhóm chỉ còn một bài cùng câu đố từ 24/10, ảnh khác, nên câu bình luận đã duyệt không còn khớp.
 - Bài học: khi gửi duyệt bình luận phải ghi kèm đường dẫn bài gốc, vì bảng tin nhóm đổi liên tục và ô tìm kiếm của nhóm không đọc được chữ trong ảnh.
 - Đã hẹn giờ ba bài mới cho 30/12, đúng nguyên văn đã duyệt: 07:30 ảnh đố vào VUI CƯỜI XẢ STRESS; 12:15 bài chữ vào Hài Bất Chấp; 19:30 ảnh vào Hài Vui Cười. Bài chữ 12:00 vào Hội Meme giữ nguyên lịch cũ. Các giờ này cần laptop bật và Chrome mở.
+- 29/12 lúc 20:10, kiểm tra Reel 27 "Bông ăn đó Mẹ" (chỉ xem): đang hiển thị nhãn "Nội dung AI". Sau 13 giờ: 1.500 lượt xem, 1.058 người xem, 22 cảm xúc, 8 bình luận, 3 lượt chia sẻ. Thời gian xem trung bình 10 giây, người xem bỏ nhiều nhất ở giây thứ 4. Lượt xem tăng đều trong 9 giờ đầu rồi gần như đứng lại. Mức thông thường của Trang ở cùng thời điểm là khoảng 400 lượt.
 - **Cách viết bình luận (chủ trang góp ý 29/12):** không dùng dấu ngoặc kép, vì khó đọc và dễ bị nhận ra là AI viết. Viết ngắn, đời thường, như người thật bình luận.
 - Nguyên tắc: mỗi Reel chia sẻ một lần cho mỗi nhóm. Bình luận vào bài của người khác thì gửi chủ trang duyệt câu chữ trước, không viết lời mời follow.
 - Ghi chú: trong 21 nhóm Trang đã tham gia có nhiều nhóm "tương tác chéo", "follow to follow". Follow từ các nhóm này thường không xem bài, kéo tỷ lệ người theo dõi thật sự xem Reel xuống.
