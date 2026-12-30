@@ -4,6 +4,13 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 30/12/2026
 
+### Tối 30/12 (khoảng 21:20): sáu bình luận, bốn lịch cho 31/12
+
+- Chủ trang đã duyệt ("Đồng ý"). Đã lên và còn hiển thị sau khi tải lại: Có Con Vui Thấy Bà, Hài Bất Chấp, ĐỐ VUI - HÀI HƯỚC. Hai bình luận lại ở trang người ghé Trang cũng đã lên.
+- **CƯỜI CHO NÓ KHOẺ tự động từ chối bình luận của Trang**, giống Hội Meme. Không gửi lại. Bài 07:30 ngày 31/12 vào nhóm này nhiều khả năng cũng bị chặn, đang hỏi chủ trang có đổi nhóm không.
+- Đã hẹn 31/12: 07:30 CƯỜI CHO NÓ KHOẺ (ảnh đố), 12:15 Hài Bất Chấp (bài chữ), 17:30 ĐỐ VUI - HÀI HƯỚC (ảnh Ba ngủ gật), 19:30 Hài Vui Cười (ảnh bị bán đứng).
+- Nhóm cho Trang bình luận tới nay: Có Con Vui Thấy Bà, Hài Bất Chấp, ĐỐ VUI - HÀI HƯỚC. Nhóm chặn: Hội Meme, CƯỜI CHO NÓ KHOẺ.
+
 ### Tối 30/12 (20:55): Reel "Ba ngủ gật" đã lên
 
 - Reel `https://www.facebook.com/reel/1205859782014097` tự đăng 20:00, có nhãn "Nội dung AI". Lúc 20:55 mới có 26 lượt xem. Gắn thẻ người theo dõi lúc 20:56 (trễ vì máy chưa mở); trong khoảng 5 phút sau đã có hai người bình luận.
