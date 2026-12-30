@@ -4,6 +4,12 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 30/12/2026
 
+### Quyết định sáng 30/12
+
+- **Quy tắc mới của chủ trang:** ai bình luận bên Trang mình thì mình qua trang của họ bình luận lại. Cách làm: chỉ vào bài công khai mới (trong khoảng 7 ngày), mỗi người tối đa một bình luận mỗi lượt, câu chữ gửi chủ trang duyệt chung với lượt bài mỗi tối. Người chỉ có bài cũ thì bỏ qua. Người thân thì hỏi chủ trang cách xưng hô.
+- Đã hủy bài chữ 12:00 ngày 30/12 vào Hội Meme (chủ trang đồng ý). Từ 31/12 chỉ đăng ở nhóm nào cho bài lên, dồn sức vào bình luận.
+- Dời bài ảnh "Chuyện nhỏ nhà Út #05" từ 20:00 ngày 30/12 sang 12:00 ngày 2/1: chủ trang đồng ý, nhưng **chưa dời được**. Hộp "Đổi lịch" của Facebook treo ở "Đang xử lý bài viết của bạn" (thử hai lần), Business Suite không hiện bài này. Cách còn lại là tạo bài mới từ `anh/ut-khieu-nai-ba.jpg` rồi xóa bản hẹn giờ cũ; việc xóa đang chờ chủ trang đồng ý.
+
 ### Đăng nhóm sáng 30/12: ảnh đố bị gỡ
 
 - 07:32 đăng ảnh đố "Tìm 3 điểm khác nhau" vào VUI CƯỜI XẢ STRESS dưới tên Trang. Bài hiện lên ngay, nhưng khoảng một phút sau đã nằm trong mục "Đã gỡ". Facebook không ghi lý do. Gỡ nhanh như vậy nên nhiều khả năng do bộ lọc tự động của nhóm (chưa xác nhận được). Không đăng lại.
