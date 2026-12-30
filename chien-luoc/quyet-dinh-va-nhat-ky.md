@@ -4,6 +4,13 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 30/12/2026
 
+### Tối 30/12 (22:30): tri ân người theo dõi
+
+- Chủ trang muốn đáp lại người hay bình luận. Làm: soạn bình luận lại mỗi tối và gửi duyệt chung. Không làm: tự bật video chạy hết để cộng lượt xem, đổi giờ hay số lượng để Facebook không nhận ra.
+- Đã trả lời ba bình luận trên Trang (hai ở Reel "Ba ngủ gật", một ở Reel 27). Các bình luận còn lại ở Reel 27 chủ trang đã tự trả lời. Trước khi trả lời phải mở hết phần phản hồi để khỏi trùng.
+- Đã hẹn bài chữ cảm ơn 20:00 ngày 3/1 (mã bài 122115141459572392). Nhắc 10:00 cùng ngày để cập nhật tên.
+- 22:27: Reel "Ba ngủ gật" có 11 cảm xúc, 7 bình luận.
+
 ### Tối 30/12 (khoảng 21:20): sáu bình luận, bốn lịch cho 31/12
 
 - Chủ trang đã duyệt ("Đồng ý"). Đã lên và còn hiển thị sau khi tải lại: Có Con Vui Thấy Bà, Hài Bất Chấp, ĐỐ VUI - HÀI HƯỚC. Hai bình luận lại ở trang người ghé Trang cũng đã lên.
