@@ -2,6 +2,17 @@
 
 File này ghi các quyết định đã chốt và những điều đã kiểm tận tay, để phiên làm việc sau đọc là biết đang ở đâu. Mục mới nhất nằm trên cùng.
 
+## 31/12/2026
+
+### Sáng 31/12 (06:25): C2 bản 2 và C3 đã làm xong, chờ chủ trang duyệt
+
+- Làm hai clip trong Google Flow bằng tín dụng miễn phí, mỗi clip 24. Ước tính còn khoảng 2.
+- **C2 "Bác sĩ Út" bản 2** (`cho-duyet/kich-cam-c2-bac-si-ban2.mp4`): hết lỗi bánh mọc lại, Út lắc đầu rõ ở giây 1 đến 2. Cần nghe đoạn 7,3 đến 8 giây: có tiếng giọng người, đoán là Ba thở dài. Nếu nghe thành lời nói thì phải tắt đoạn đó.
+- **C3 "Mẹ ăn vụng bánh"** (`cho-duyet/kich-cam-c3-me-an-vung.mp4`): đổi từ quệt kem sang ăn cả bánh vì bánh trong ảnh không có kem. Hình đạt. Phổ âm thanh không thấy dấu hiệu tiếng nói.
+- **Flow trả tiếng rất nhỏ** (khoảng -43 đến -50 LUFS, trong khi Reel 27 là -14). Từ nay mọi clip Flow phải lọc tiếng ù và nâng tiếng trước khi gửi duyệt.
+- C1 "Ra-đa bánh" đang hẹn 20:00 tối nay là bản tiếng nhỏ (-42,8 LUFS). Đã làm bản tiếng rõ `cho-duyet/kich-cam-c1-ra-da-banh-tieng-ro.mp4` (-21 LUFS), chờ chủ trang đồng ý mới thay.
+- Đề xuất lịch: C2 20:00 ngày 2/1, C3 20:00 ngày 6/1. Chưa hẹn clip nào.
+
 ## 30/12/2026
 
 ### Tối 30/12 (22:30): tri ân người theo dõi
