@@ -8,7 +8,8 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 - **Quy tắc mới của chủ trang:** ai bình luận bên Trang mình thì mình qua trang của họ bình luận lại. Cách làm: chỉ vào bài công khai mới (trong khoảng 7 ngày), mỗi người tối đa một bình luận mỗi lượt, câu chữ gửi chủ trang duyệt chung với lượt bài mỗi tối. Người chỉ có bài cũ thì bỏ qua. Người thân thì hỏi chủ trang cách xưng hô.
 - Đã hủy bài chữ 12:00 ngày 30/12 vào Hội Meme (chủ trang đồng ý). Từ 31/12 chỉ đăng ở nhóm nào cho bài lên, dồn sức vào bình luận.
-- Dời bài ảnh "Chuyện nhỏ nhà Út #05" từ 20:00 ngày 30/12 sang 12:00 ngày 2/1: chủ trang đồng ý, nhưng **chưa dời được**. Hộp "Đổi lịch" của Facebook treo ở "Đang xử lý bài viết của bạn" (thử hai lần), Business Suite không hiện bài này. Cách còn lại là tạo bài mới từ `anh/ut-khieu-nai-ba.jpg` rồi xóa bản hẹn giờ cũ; việc xóa đang chờ chủ trang đồng ý.
+- Bài ảnh "Chuyện nhỏ nhà Út #05" đã dời từ 20:00 ngày 30/12 sang 12:00 ngày 2/1. Hộp "Đổi lịch" của Facebook treo (thử hai lần), nên tạo bài mới qua Windsor từ `anh/ut-khieu-nai-ba.jpg`, kiểm tra đã vào lịch, rồi xóa bản cũ (chủ trang đồng ý). Bài là tranh vẽ, không gắn nhãn AI, giống bản cũ.
+- Lượt bình luận lại đầu tiên (chủ trang duyệt): đã đăng ba bình luận dưới tên Trang ở trang của ba người từng bình luận Reel 27. Cả ba hiện lên bình thường.
 
 ### Đăng nhóm sáng 30/12: ảnh đố bị gỡ
 
