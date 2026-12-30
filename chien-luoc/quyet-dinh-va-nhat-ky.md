@@ -4,6 +4,14 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 30/12/2026
 
+### Tối 30/12 (19:30): máy vẫn chưa kết nối
+
+- Bài ảnh 19:30 vào Hài Vui Cười và bài chữ 12:15 vào Hài Bất Chấp đều **chưa đăng**. Dời cả hai sang 31/12 nếu chủ trang đồng ý.
+- Đã sửa ảnh đố `cho-duyet/do-27-tim-3-diem-khac.jpg`: trả lại hai khối gỗ ở mép phải, giờ đúng 3 điểm khác (áo Ba, xe, con vịt).
+- Ảnh mới `cho-duyet/anh-ngu-gat-vit.jpg`: khung giây 4,6 của "Ba ngủ gật".
+- Lượt bài 31/12 chờ duyệt: 07:30 ảnh đố vào CƯỜI CHO NÓ KHOẺ; 12:15 bài chữ méc mẹ vào Hài Bất Chấp; 17:30 ảnh Ba ngủ gật vào ĐỐ VUI - HÀI HƯỚC; 19:30 ảnh bị bán đứng vào Hài Vui Cười. CƯỜI CHO NÓ KHOẺ và ĐỐ VUI chưa từng thử đăng, thử mỗi nhóm một bài.
+- Năm bình luận và phần bình luận lại chưa soạn được vì phải xem bài gốc trong Chrome.
+
 ### Trưa 30/12: chưa đăng được bài 12:15
 
 - 12:15: bài chữ vào Hài Bất Chấp **chưa đăng**, vì laptop và Chrome của chủ trang không kết nối. Không dùng đường khác. Chờ chủ trang mở máy rồi đăng, chỉ một lần. Việc xem trả lời cho ba bình luận tối 29/12 cũng chưa làm được.
