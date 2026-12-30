@@ -4,6 +4,17 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 30/12/2026
 
+### Tối 30/12 (20:55): Reel "Ba ngủ gật" đã lên
+
+- Reel `https://www.facebook.com/reel/1205859782014097` tự đăng 20:00, có nhãn "Nội dung AI". Lúc 20:55 mới có 26 lượt xem. Gắn thẻ người theo dõi lúc 20:56 (trễ vì máy chưa mở); trong khoảng 5 phút sau đã có hai người bình luận.
+- Trang có 503 người theo dõi, Reel 27 có 1,5 nghìn lượt xem.
+- Bốn bình luận nhóm chờ chủ trang duyệt, kèm đường dẫn bài gốc:
+  - Có Con Vui Thấy Bà, ảnh trái táo dính răng: `/groups/coconvuithayba/posts/1889929972404701`
+  - Hài Bất Chấp, video cả nhà kèm con học: `/groups/2104395253395692/posts/2686747205160491`
+  - ĐỐ VUI - HÀI HƯỚC, đoán thành ngữ 6 tiếng: `/groups/1706706126267140/posts/4729949763942746`
+  - CƯỜI CHO NÓ KHOẺ, câu đố mình rồng đuôi phụng: `/groups/255269886665085/posts/1474004608124934`
+- Hai bình luận lại chờ duyệt. Bỏ qua trang không mở bình luận và trang có nội dung chính trị, để giữ hình ảnh nhà Út trung lập.
+
 ### Tối 30/12 (19:30): máy vẫn chưa kết nối
 
 - Bài ảnh 19:30 vào Hài Vui Cười và bài chữ 12:15 vào Hài Bất Chấp đều **chưa đăng**. Dời cả hai sang 31/12 nếu chủ trang đồng ý.
