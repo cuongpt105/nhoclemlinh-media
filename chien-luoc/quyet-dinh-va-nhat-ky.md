@@ -4,6 +4,22 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 30/12/2026
 
+### Đăng nhóm sáng 30/12: ảnh đố bị gỡ
+
+- 07:32 đăng ảnh đố "Tìm 3 điểm khác nhau" vào VUI CƯỜI XẢ STRESS dưới tên Trang. Bài hiện lên ngay, nhưng khoảng một phút sau đã nằm trong mục "Đã gỡ". Facebook không ghi lý do. Gỡ nhanh như vậy nên nhiều khả năng do bộ lọc tự động của nhóm (chưa xác nhận được). Không đăng lại.
+- Trạng thái thật của các bài trước, xem ở trang "Nội dung của bạn" từng nhóm (đuôi `/my_posted_content`, `/my_pending_content`, `/my_removed_content`):
+
+| Nhóm | Bài | Trạng thái sáng 30/12 |
+|---|---|---|
+| Hài Vui Cười | Chia sẻ Reel 27 | **Đã đăng** |
+| Hội Meme video hài bựa | Chia sẻ Reel 27, ảnh ghép hai khung | Mục "Đang chờ" ghi 2 bài; ảnh ghép cũng hiện ở mục "Đã gỡ" (1 bài) |
+| HÀI HƯỚC VUI CƯỜI | Chia sẻ Reel 27 | Đã gỡ |
+| VUI CƯỜI XẢ STRESS | Ảnh đố | Đã gỡ |
+
+- Hai bình luận tối 29/12 ở Hài Bất Chấp và ĐỐ VUI - HÀI HƯỚC vẫn còn, chưa có ai trả lời. Bình luận ở Có Con Vui Thấy Bà chưa xem lại.
+- Bài học: bài hiện lên ngay sau khi bấm Đăng chưa chắc là đã đăng. Phải tải lại và xem trang "Nội dung của bạn" rồi mới ghi kết quả.
+- Lỗi nhỏ của ảnh đố: khối gỗ xanh nhạt ở mép phải cũng gần như mất ở ảnh bên phải, nên thực ra có 4 điểm khác chứ không phải 3. Muốn dùng lại ở nhóm khác thì sửa ảnh trước.
+
 ### Hai clip kịch câm tạo sáng 30/12 (Google Flow, Omni 1.2 Flash, 720p, 8 giây, mỗi clip 24 tín dụng miễn phí)
 
 - **C1 "Ra-đa bánh"**: `cho-duyet/kich-cam-c1-ra-da-banh.mp4`. Đạt các điểm kiểm bằng khung hình: đúng chuỗi (Ba hé nắp, Út và Bông cùng ngoái lên, Ba đóng nắp, hai cái đầu quay đi, Ba mở lại, hai cái đầu ngoái lên lần nữa); Bông nằm yên, chỉ quay đầu; hộp trắng, không chữ; gương mặt giống các video cũ. Có tiếng ở giây 0 đến 1,6, 2,9, 4,0 và 5,7; từ giây 6,2 đến hết gần như im. Ở giây 5,7 đến 6,2 có một tiếng có cao độ (có thể là tiếng thở dài của Ba), chủ trang cần nghe để chắc không phải tiếng nói. Chờ chủ trang duyệt, chưa hẹn đăng.
