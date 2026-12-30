@@ -4,6 +4,10 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 30/12/2026
 
+### Trưa 30/12: chưa đăng được bài 12:15
+
+- 12:15: bài chữ vào Hài Bất Chấp **chưa đăng**, vì laptop và Chrome của chủ trang không kết nối. Không dùng đường khác. Chờ chủ trang mở máy rồi đăng, chỉ một lần. Việc xem trả lời cho ba bình luận tối 29/12 cũng chưa làm được.
+
 ### Quyết định sáng 30/12
 
 - **Quy tắc mới của chủ trang:** ai bình luận bên Trang mình thì mình qua trang của họ bình luận lại. Cách làm: chỉ vào bài công khai mới (trong khoảng 7 ngày), mỗi người tối đa một bình luận mỗi lượt, câu chữ gửi chủ trang duyệt chung với lượt bài mỗi tối. Người chỉ có bài cũ thì bỏ qua. Người thân thì hỏi chủ trang cách xưng hô.
