@@ -4,6 +4,13 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 31/12/2026
 
+### Sáng 31/12 (07:50): đã hẹn ba clip kịch câm, đều có nhãn AI
+
+- Chủ trang duyệt cả ba ("cả 3 đều đạt").
+- "Ra-đa bánh" 20:00 ngày 31/12: thay bằng bản tiếng rõ (mã 122115265245572392), đã xóa lịch bản tiếng nhỏ.
+- "Bác sĩ Út" bản 2: 20:00 ngày 2/1. "Mẹ ăn vụng bánh": 20:00 ngày 6/1.
+- Đã đặt nhắc gắn thẻ người theo dõi 20:05 ngày 2/1 và 6/1, và nhắc làm C4, C5 sáng 1/1.
+
 ### Sáng 31/12 (06:25): C2 bản 2 và C3 đã làm xong, chờ chủ trang duyệt
 
 - Làm hai clip trong Google Flow bằng tín dụng miễn phí, mỗi clip 24. Ước tính còn khoảng 2.
