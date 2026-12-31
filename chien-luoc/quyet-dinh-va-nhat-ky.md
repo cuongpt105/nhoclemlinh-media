@@ -4,6 +4,13 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 31/12/2026
 
+### Tối 31/12 (20:10): "Ra-đa bánh" đã lên cả Facebook và TikTok
+
+- Facebook: Reel `https://www.facebook.com/reel/2234889654093253`, tự lên 20:00, có nhãn "Nội dung AI", đã gắn thẻ người theo dõi 20:07. Đây là đường dẫn để chia sẻ vào Hài Vui Cười 19:30 ngày 1/1.
+- TikTok: đăng 20:08, có nhãn AI, công khai.
+- Facebook: "Ba ngủ gật" 452 lượt xem sau 24 giờ, Reel 27 khoảng 1,5 nghìn.
+- TikTok sau 7 giờ: **Tập 7 "Anh Hai đạp Út" 1.797 lượt xem, 24 lượt thích**; năm video còn lại từ 91 đến 171. Cảnh té khỏi giường ngay đầu clip ăn khách hơn hẳn. Clip mới nên mở đầu bằng một cú bất ngờ nhìn là hiểu.
+
 ### Tối 31/12 (20:00): đã gửi bình luận, hẹn ba bài nhóm ngày 1/1
 
 - Chủ trang đồng ý cả lượt. Sáu trên bảy bình luận đã lên và bốn bình luận trong nhóm còn nguyên sau khi tải lại (Có Con Vui Thấy Bà, Hài Bất Chấp, ĐỐ VUI, **Hài Vui Cười, lần đầu thử và được**), cộng hai bình luận lại ở trang Lê Thị Hồng Vẹn và Quỳnh Vân Phạm.
