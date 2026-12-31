@@ -4,6 +4,17 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 31/12/2026
 
+### Tối 31/12 (20:55): video năm mới có hai cảnh
+
+- Chủ trang gửi thêm ảnh cả nhà nâng ly nước cam quanh bàn tiệc: xem pháo hoa xong thì cả nhà vào đón năm mới và chúc nhau. Ảnh: `cho-duyet/NM-canh-2-nang-ly.jpg` (đã có trong thư viện Flow).
+- Flow (Omni 1.2 Flash, 720p): 3 tín dụng mỗi giây, từ 3 đến 10 giây, dùng được cả khung đầu lẫn khung cuối. Kế hoạch với 50 tín dụng: cảnh 1 dài 6 giây (18), cảnh 2 dài 5 giây (15), còn 17 để làm lại một cảnh.
+- Cảnh 1, khung đầu `Four people running indoors`, khung cuối `NM-khung-cuoi-ban-cong`:
+  "One continuous shot, no cuts. The four family members run laughing out of the living room onto the balcony, the toddler first. The camera pans smoothly to the right with them as the night sky opens up full of golden and pink fireworks. They gather together, stop and look up in wonder, ending exactly in the pose of the last frame. Everyone stays well inside the balcony, away from the railing. Exactly four people, each with two arms and two legs. Lips never move as if talking. Sound: running footsteps, children giggling, loud firework bangs and crackles. No dialogue, no speech, no music, no on-screen text."
+- Cảnh 2, khung đầu `NM-canh-2-nang-ly`:
+  "Use this image as the first frame. One continuous static shot, no cuts. The family gently raise their orange juice glasses and clink them together over the table, then laugh happily at each other; the toddler keeps his glass in both hands. Fireworks keep bursting outside the window. Food on the table does not change. Exactly four people. Lips never move as if talking. Sound: soft glass clinks, warm laughter, distant fireworks. No dialogue, no speech, no music, no on-screen text."
+- Ghép: `/home/claude/kich-cam-thu/nm/ghep.sh canh1.mp4 canh2.mp4 nam-moi-2027.mp4`, chữ đã vẽ sẵn (chu1.png, chu2.png). Đã thử, chạy được.
+- Dự phòng: cảnh 1 bắt buộc phải đạt. Cảnh 2 không đạt thì dùng chính ảnh nâng ly phóng nhẹ (truyền file .jpg vào ghep.sh, không tốn tín dụng). Quyền tự đăng của chủ trang áp dụng cho video này.
+
 ### Tối 31/12 (20:45): video chúc mừng năm mới, chủ trang giao quyền tự đăng
 
 - Chủ trang gửi ảnh nhà Út (AI) đứng ban công xem pháo hoa, muốn cả nhà chạy từ trong nhà ra ban công đón giao thừa. Ảnh đó là khung cuối; khung đầu đã dựng bằng Flow (ảnh miễn phí, 0 tín dụng). Hai khung: `cho-duyet/NM-khung-dau-trong-nha.jpg`, `cho-duyet/NM-khung-cuoi-ban-cong.jpg`.
