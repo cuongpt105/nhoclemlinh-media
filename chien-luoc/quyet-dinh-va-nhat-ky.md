@@ -4,6 +4,11 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 31/12/2026
 
+### Chiều 31/12 (17:35): ảnh Ba ngủ gật vào ĐỐ VUI - HÀI HƯỚC đã lên
+
+- Sau hơn một phút bài vẫn ở mục Đã đăng, không chờ duyệt, không bị gỡ (nhóm 97,3 nghìn thành viên). Còn giữ tới tối thì ngày 1/1 đăng ảnh đố ba điểm khác ở nhóm này.
+- Bài chữ 12:15 ở Hài Bất Chấp (`/groups/2104395253395692/posts/2687471001754778`) vẫn còn sau 5 giờ nhưng **chưa có cảm xúc hay bình luận nào**. Nhóm này cho đăng, nhưng bài chữ trơn không kéo được ai. Lần sau thử ảnh hoặc video.
+
 ### Chiều 31/12: không hẹn giờ trên TikTok, đăng tay cùng lúc với Facebook
 
 - Chủ trang quyết: không cần quyền lưu video để hẹn giờ. Clip lên Facebook lúc nào thì đăng TikTok lúc đó. Máy mở 24/7.
