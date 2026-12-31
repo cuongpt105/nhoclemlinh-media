@@ -4,6 +4,10 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 31/12/2026
 
+### Trưa 31/12 (12:20): bài chữ vào Hài Bất Chấp đã lên
+
+- Bài "Hỏi thật, nhà ai cũng có một đứa nhỏ chuyên đi méc mẹ hả mọi người" nằm ở mục Đã đăng sau hơn một phút, không chờ duyệt, không bị gỡ. Hài Bất Chấp (92 nghìn thành viên) tạm xếp vào nhóm nhận bài. Xem lại tương tác lúc 17:30.
+
 ### Sáng 31/12 (07:50): đã hẹn ba clip kịch câm, đều có nhãn AI
 
 - Chủ trang duyệt cả ba ("cả 3 đều đạt").
