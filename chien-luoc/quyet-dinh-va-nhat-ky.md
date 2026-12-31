@@ -4,6 +4,12 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 31/12/2026
 
+### Đêm 31/12 (23:10): sửa video giao thừa theo góp ý của chủ trang
+
+- Góp ý: pháo hoa nổ phía sau mà cả nhà nhìn hướng khác, giống chụp hình cho khán giả xem chứ không phải đang xem pháo hoa.
+- Sửa: bỏ cảnh đứng chụp hình. Bản mới 11 giây gồm chạy ra ban công, máy quay sau lưng thấy cả nhà ngước nhìn pháo hoa trước mặt (cảnh mới, 15 credit miễn phí), rồi nâng ly. Còn 2 credit.
+- **Quy tắc cho các clip sau:** hướng nhìn của nhân vật phải khớp với chuyện đang xảy ra. Họ nhìn vào thứ họ đang quan tâm, không quay mặt ra khán giả nếu truyện không cần. Kiểm tra điều này ngay từ ảnh mở đầu, trước khi tốn credit.
+
 ### Đêm 31/12 (22:55): video giao thừa và bản thử 3D
 
 - **Video thật (hình của chủ trang):** hai cảnh Flow, đều đạt ở lần tạo đầu. Cảnh 1 (6 giây, 18 credit) cả nhà chạy ra ban công; cảnh 2 (5 giây, 15 credit) nâng ly. Ghép dài 10,6 giây. Còn 17 credit miễn phí. Lên lịch Facebook 0:00 ngày 1/1 có nhãn AI, chủ trang đã cho tự đăng nếu đạt. TikTok đăng ngay sau đó.
