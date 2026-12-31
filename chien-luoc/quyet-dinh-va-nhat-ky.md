@@ -4,6 +4,14 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 31/12/2026
 
+### Trưa 31/12 (13:05): bắt đầu đăng song song lên TikTok
+
+- Trang TikTok: `https://www.tiktok.com/@nhanhoclemlinh` (18 follower, 108 lượt thích trước khi đăng bù). Chủ trang muốn video nào đăng Facebook thì đăng luôn TikTok, có nhãn AI.
+- Đã đăng bù đủ 6 video thiếu, chú thích dùng lại từ Facebook, tất cả công khai: "Mẹ chỉ muốn ngủ" (21/12), Tập 7 Anh Hai đạp Út (26/12), "Anh Tony thi" (27/12), "Út khiếu nại Ba" (28/12), "Bông ăn đó Mẹ" (29/12), "Ba ngủ gật" (30/12). TikTok giờ có 25 video.
+- Cách đăng: Chrome của chủ trang, `tiktok.com/tiktokstudio/upload`, file dưới 3,8 MB, mở "Hiển thị thêm" để bật "Nội dung do AI tạo". Không cần Windsor.
+- TikTok Studio hẹn giờ được, nhưng lần đầu hỏi quyền lưu video trên máy chủ của họ. Chờ chủ trang đồng ý rồi mới hẹn 7 clip: 31/12, 1/1, 2/1, 4/1, 6/1, 7/1, 10/1, cùng 20:00. Nếu tối nay chưa có trả lời thì đăng tay "Ra-đa bánh" lúc 20:05.
+- View và follow TikTok tính riêng, không cộng vào KPI Facebook.
+
 ### Trưa 31/12 (12:20): bài chữ vào Hài Bất Chấp đã lên
 
 - Bài "Hỏi thật, nhà ai cũng có một đứa nhỏ chuyên đi méc mẹ hả mọi người" nằm ở mục Đã đăng sau hơn một phút, không chờ duyệt, không bị gỡ. Hài Bất Chấp (92 nghìn thành viên) tạm xếp vào nhóm nhận bài. Xem lại tương tác lúc 17:30.
