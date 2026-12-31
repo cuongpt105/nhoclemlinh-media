@@ -4,6 +4,15 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 31/12/2026
 
+### Tối 31/12 (21:00): chuẩn độ dài clip mới, chủ trang chốt
+
+- **Clip nào cũng ít nhất 10 giây.** Chủ trang không đồng ý clip 4 đến 5 giây.
+- **Mỗi ngày 2 clip:** mỗi clip 8 giây chuyển động (24 tín dụng), cộng 2 đến 3 giây cuối dừng hình phóng vào mặt nhân vật đúng lúc hài nhất, kèm tiếng động vui. Làm sau 22:40 mỗi tối, khi tín dụng mới về. Vẫn gửi duyệt trước khi hẹn đăng.
+- Video năm mới tối nay là trường hợp riêng (hai cảnh, khoảng 10,5 giây, được tự đăng).
+- C2 (2/1) và C3 (6/1) dài 8 giây đã duyệt, giữ nguyên lịch.
+- C4, C5 dời từ sáng 1/1 sang 22:45 tối 1/1 vì tối nay dùng gần hết tín dụng.
+- Không dùng tài khoản Flow của vợ chủ trang. Nếu chị muốn, chị tự tạo bằng tài khoản của mình rồi gửi file.
+
 ### Tối 31/12 (20:55): video năm mới có hai cảnh
 
 - Chủ trang gửi thêm ảnh cả nhà nâng ly nước cam quanh bàn tiệc: xem pháo hoa xong thì cả nhà vào đón năm mới và chúc nhau. Ảnh: `cho-duyet/NM-canh-2-nang-ly.jpg` (đã có trong thư viện Flow).
