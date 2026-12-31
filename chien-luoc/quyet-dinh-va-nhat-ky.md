@@ -2,6 +2,14 @@
 
 File này ghi các quyết định đã chốt và những điều đã kiểm tận tay, để phiên làm việc sau đọc là biết đang ở đâu. Mục mới nhất nằm trên cùng.
 
+## 1/1/2027
+
+### 0:00: video giao thừa lên sóng
+
+- Facebook: https://www.facebook.com/reel/1179503794785384, lên đúng 0:00, nhãn "Nội dung AI" hiện rõ, đã bình luận gắn thẻ người theo dõi một lần. Trang có 500 người theo dõi.
+- TikTok: đăng cùng video ngay sau đó, nhãn AI bật.
+- Rút kinh nghiệm: chữ trên video đặt ở khoảng 70 đến 85% chiều cao bị tên Trang và chú thích của Facebook đè lên. Từ clip sau, chữ (nếu có) đặt ở phần trên, trong khoảng 10 đến 25% chiều cao.
+
 ## 31/12/2026
 
 ### Đêm 31/12 (23:10): sửa video giao thừa theo góp ý của chủ trang

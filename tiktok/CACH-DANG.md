@@ -14,6 +14,7 @@ Trang: https://www.tiktok.com/@nhanhoclemlinh (đã đăng nhập sẵn trong Ch
 | Ngày | File | Chú thích |
 |---|---|---|
 | 31/12 | 3112-ra-da-banh.mp4 | Ba mua bánh về đón năm mới mà tính mở một mình đó cô chú. Con với Bông nghe hết à nha. Ở nhà cô chú, ai là người thính tai nhất vậy ạ? #NhocLemLinh #haigiadinh #BongPoodle |
+| 1/1, 0:00 (đã đăng) | 0101-chuc-mung-nam-moi.mp4 | Nhà Út chúc cô chú năm mới 2027 nhiều sức khỏe, nhiều niềm vui, cả nhà lúc nào cũng rộn tiếng cười nha ❤️🎆 Cô chú đang đón giao thừa ở đâu vậy ạ? #NhocLemLinh #ChucMungNamMoi #haigiadinh |
 | 1/1 | 0101-ba-mua-con-tang.mp4 | Ba mua hoa, nhờ Út đưa giùm và dặn: "Nhớ nói Ba tặng nha!" 🌸 Ai ngờ người được Mẹ hôn lại không phải Ba. 😂 Nhà cô chú, ai là người hay giành công nhất ạ? #NhocLemLinh #BeUt #HaiHuocGiaDinh |
 | 2/1 | 0201-bac-si-ut.mp4 | Năm mới Ba hứa bớt ăn ngọt. Bác sĩ Út khám xong thấy phải giữ bánh giùm Ba cho chắc. Năm nay cô chú tự hứa với mình điều gì ạ? #NhocLemLinh #BacSiUt #haigiadinh |
 | 4/1 | 0401-bac-si-noi-nho.mp4 | Ba kêu đau lưng, cúi không nổi để nhặt đồ chơi. 🤕 Bác sĩ Út chỉ cần nói nhỏ một câu là Ba hết bệnh liền! 🩺😂 Nhà cô chú có ai hay "đau lưng" đúng lúc vậy không ạ? #NhocLemLinh #BeUt #HaiHuocGiaDinh |
