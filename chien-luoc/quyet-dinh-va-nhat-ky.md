@@ -4,6 +4,15 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 31/12/2026
 
+### Tối 31/12 (20:45): video chúc mừng năm mới, chủ trang giao quyền tự đăng
+
+- Chủ trang gửi ảnh nhà Út (AI) đứng ban công xem pháo hoa, muốn cả nhà chạy từ trong nhà ra ban công đón giao thừa. Ảnh đó là khung cuối; khung đầu đã dựng bằng Flow (ảnh miễn phí, 0 tín dụng). Hai khung: `cho-duyet/NM-khung-dau-trong-nha.jpg`, `cho-duyet/NM-khung-cuoi-ban-cong.jpg`.
+- **Tín dụng Flow làm mới 22:40 hằng ngày**, 50 mỗi ngày. Làm clip lúc 22:41.
+- **Riêng video này, chủ trang nói "bạn kiểm tra ổn thì tự đăng luôn"** vì anh đi ngủ. Các clip khác vẫn phải chờ duyệt.
+- Điều kiện đăng: đúng bốn người suốt clip, mặt và quần áo đúng, tay chân bình thường, không ai trèo hay tựa nguy hiểm vào lan can, không lời thoại lạ, chữ tiếng Việt đúng dấu và không che mặt. Không đạt sau hai lần làm thì không đăng.
+- Hẹn Facebook 0:00 ngày 1/1 có nhãn AI; 0:02 gắn thẻ và đăng TikTok có nhãn AI.
+- Chú thích: Nhà Út chúc cô chú năm mới 2027 nhiều sức khỏe, nhiều niềm vui, cả nhà lúc nào cũng rộn tiếng cười nha ❤️🎆 Cô chú đang đón giao thừa ở đâu vậy ạ? #NhocLemLinh #ChucMungNamMoi #haigiadinh
+
 ### Tối 31/12 (20:10): "Ra-đa bánh" đã lên cả Facebook và TikTok
 
 - Facebook: Reel `https://www.facebook.com/reel/2234889654093253`, tự lên 20:00, có nhãn "Nội dung AI", đã gắn thẻ người theo dõi 20:07. Đây là đường dẫn để chia sẻ vào Hài Vui Cười 19:30 ngày 1/1.
