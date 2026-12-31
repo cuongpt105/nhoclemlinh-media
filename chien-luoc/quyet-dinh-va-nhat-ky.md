@@ -4,6 +4,22 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 31/12/2026
 
+### Tối 31/12 (19:50): ảnh vào Hài Vui Cười, lượt 1/1 chờ duyệt
+
+- Ảnh "Bị con bán đứng" đã lên Hài Vui Cười (141 nghìn thành viên). **Quản trị viên nhóm bấm duyệt** trong vài phút. Ảnh Ba ngủ gật ở ĐỐ VUI vẫn còn sau 2 giờ.
+- 19:40: Trang có **501 người theo dõi** (tối 30/12 là 503). Hai bài nhóm hôm nay (Hài Bất Chấp, ĐỐ VUI) chưa có cảm xúc hay bình luận nào. Đăng nhóm mới chỉ là không bị chặn, chưa kéo được người.
+- Lượt 1/1 chờ chủ trang duyệt (chưa đăng gì):
+  - 12:15 ĐỐ VUI - HÀI HƯỚC: `cho-duyet/do-27-tim-3-diem-khac.jpg`, "Ai tìm đủ 3 chỗ khác nhau trong 10 giây là mắt tinh lắm nha"
+  - 17:30 Hài Bất Chấp: `cho-duyet/meme-27-giu-bi-mat.jpg`, "Nhờ con giữ bí mật được đúng một phút"
+  - 19:30 Hài Vui Cười: chia sẻ Reel "Ra-đa bánh", "Tính ăn bánh một mình mà quên nhà có hai cái ra đa"
+- Năm bình luận nhóm:
+  - `/groups/coconvuithayba/posts/1892299078834457` (bài toán con bò): 28 con bò mà còn có 16, chắc 12 con kia Út nhà mình dắt đi chơi rồi 😂
+  - `/groups/2104395253395692/posts/2687817655053446` (mèo nằm ngửa): Bông nhà mình cũng y chang, mới đưa tay ra là nằm ngửa chờ sẵn rồi 😂
+  - `/groups/1706706126267140/posts/4732054313732291` (U R Ộ A C L U): Rau luộc nè. Nhà mình thì Út chỉ chấm nước mắm mút thôi, rau để Ba ăn 😂
+  - `/groups/261104484072842/posts/3564035317113059` (tờ 1 nghìn in ngược): 1 củ là 1 củ khoai đúng không, vậy mình lấy liền 😂
+  - `/groups/311442602669418/posts/2633385837141738` (ghép ca dao; nhóm chưa thử bình luận): Má ơi con vịt chết chìm, thò tay vớt nó cá kìm cắn con 😂
+- Hai bình luận lại: `/hong.ven.39/posts/pfbid02VrtLSKhip68idUKerWafEchenEZUfZogkrURo671MroG5rDqXGd2VBgogkUCbVQBl` (video chuyến tàu 2026) và `/quynh.van.pham.82988/posts/pfbid02wq7TWkeUjCW6DwhTNfoXhNCqCGjcsbtAb77iR3LCBf1P9jQWvSqSs2ugDpr8EPSTl` (Bếp Quỳnh). Người thứ ba không mở bình luận công khai, bỏ qua.
+
 ### Chiều 31/12 (17:35): ảnh Ba ngủ gật vào ĐỐ VUI - HÀI HƯỚC đã lên
 
 - Sau hơn một phút bài vẫn ở mục Đã đăng, không chờ duyệt, không bị gỡ (nhóm 97,3 nghìn thành viên). Còn giữ tới tối thì ngày 1/1 đăng ảnh đố ba điểm khác ở nhóm này.
