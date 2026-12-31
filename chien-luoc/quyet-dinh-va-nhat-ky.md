@@ -4,6 +4,11 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 31/12/2026
 
+### Chiều 31/12: không hẹn giờ trên TikTok, đăng tay cùng lúc với Facebook
+
+- Chủ trang quyết: không cần quyền lưu video để hẹn giờ. Clip lên Facebook lúc nào thì đăng TikTok lúc đó. Máy mở 24/7.
+- Bảy file và chú thích sẵn ở `tiktok/`, cách làm ở `tiktok/CACH-DANG.md`. Bước này gộp vào các nhắc 20:05 ngày 31/12, 1/1, 2/1, 4/1, 6/1, 7/1, 10/1.
+
 ### Trưa 31/12 (13:05): bắt đầu đăng song song lên TikTok
 
 - Trang TikTok: `https://www.tiktok.com/@nhanhoclemlinh` (18 follower, 108 lượt thích trước khi đăng bù). Chủ trang muốn video nào đăng Facebook thì đăng luôn TikTok, có nhãn AI.
