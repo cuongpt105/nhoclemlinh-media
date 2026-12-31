@@ -4,6 +4,12 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 31/12/2026
 
+### Tối 31/12 (20:00): đã gửi bình luận, hẹn ba bài nhóm ngày 1/1
+
+- Chủ trang đồng ý cả lượt. Sáu trên bảy bình luận đã lên và bốn bình luận trong nhóm còn nguyên sau khi tải lại (Có Con Vui Thấy Bà, Hài Bất Chấp, ĐỐ VUI, **Hài Vui Cười, lần đầu thử và được**), cộng hai bình luận lại ở trang Lê Thị Hồng Vẹn và Quỳnh Vân Phạm.
+- **CƯỜI VUI MỖI NGÀY tự động từ chối bình luận của Trang.** Không gửi lại. Nhóm chặn bình luận tới nay: Hội Meme, CƯỜI CHO NÓ KHOẺ, CƯỜI VUI MỖI NGÀY.
+- Đã hẹn 1/1: 12:15 ĐỐ VUI, 17:30 Hài Bất Chấp, 19:30 Hài Vui Cười.
+
 ### Tối 31/12 (19:50): ảnh vào Hài Vui Cười, lượt 1/1 chờ duyệt
 
 - Ảnh "Bị con bán đứng" đã lên Hài Vui Cười (141 nghìn thành viên). **Quản trị viên nhóm bấm duyệt** trong vài phút. Ảnh Ba ngủ gật ở ĐỐ VUI vẫn còn sau 2 giờ.
