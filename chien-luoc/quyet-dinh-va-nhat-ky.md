@@ -7,8 +7,7 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 ### Đêm 31/12 (22:55): video giao thừa và bản thử 3D
 
 - **Video thật (hình của chủ trang):** hai cảnh Flow, đều đạt ở lần tạo đầu. Cảnh 1 (6 giây, 18 credit) cả nhà chạy ra ban công; cảnh 2 (5 giây, 15 credit) nâng ly. Ghép dài 10,6 giây. Còn 17 credit miễn phí. Lên lịch Facebook 0:00 ngày 1/1 có nhãn AI, chủ trang đã cho tự đăng nếu đạt. TikTok đăng ngay sau đó.
-- **Bản thử 3D (chờ duyệt, chưa đăng):** `cho-duyet/thu-3d-chuc-mung-nam-moi.mp4`, 12 giây, làm bằng Blender từ đúng hai hình 3D của chủ trang, không tốn credit. Cả nhà được tách nền, làm nổi khối, đứng trước ban công, pháo hoa 3D, máy quay di chuyển. Mã nguồn ở `nguon-3d/`.
-- Rút kinh nghiệm: khi chủ trang đưa hình nhân vật thì dùng đúng hình đó, không nặn lại. Hiệu ứng chớp mắt làm méo mặt nên đã bỏ. Hình phẳng chỉ nhún, nghiêng đầu, vẫy tay nhẹ được; muốn đi, chạy, quay lưng thì cần file mô hình (.glb, .fbx, .blend) hoặc dùng Flow.
+- **Bản thử 3D bằng Blender: chủ trang xem và không ưng, đã bỏ.** Không đăng, không làm tiếp hướng 3D. Tập trung vào video kiểu thật.
 
 ### Tối 31/12 (22:14): trả lời bình luận mới
 
