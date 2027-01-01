@@ -20,4 +20,5 @@ Trang: https://www.tiktok.com/@nhanhoclemlinh (đã đăng nhập sẵn trong Ch
 | 4/1 | 0401-bac-si-noi-nho.mp4 | Ba kêu đau lưng, cúi không nổi để nhặt đồ chơi. 🤕 Bác sĩ Út chỉ cần nói nhỏ một câu là Ba hết bệnh liền! 🩺😂 Nhà cô chú có ai hay "đau lưng" đúng lúc vậy không ạ? #NhocLemLinh #BeUt #HaiHuocGiaDinh |
 | 6/1 | 0601-me-an-vung.mp4 | Mẹ dặn chưa ăn cơm thì chưa được ăn bánh. Con ngoan lắm, con chỉ quay lại nhìn thôi à. Hồi nhỏ cô chú có bắt gặp người lớn ăn vụng lần nào chưa ạ? #NhocLemLinh #haigiadinh |
 | 7/1 | 0701-dem-toi-muoi.mp4 | Mẹ dặn: "Con đếm tới mười rồi mới được ăn." 🍪 Út làm đúng từng chữ Mẹ nói luôn, chỉ là theo kiểu của Út! 🤣 Cuối cùng ai mới là người đếm đủ mười vậy cô chú? #NhocLemLinh #BeUt #HaiHuocGiaDinh |
+| 8/1 | 0801-remote-khung-long.mp4 | Ba coi ti vi mê quá nên con mượn cái remote, có gửi lại Ba bạn khủng long cho đỡ trống tay. Nhà cô chú ai là người giữ remote vậy ạ? #NhocLemLinh #haigiadinh |
 | 10/1 | 1001-bung-ba-keu-gi.mp4 | Bụng Ba kêu quá, phải nhờ bác sĩ Út nghe giùm. 🩺 Kết quả khám làm Ba ôm đĩa bánh không kịp! 🧁😂 Cô chú đoán thử bụng Ba kêu gì ạ? #NhocLemLinh #BeUt #HaiHuocGiaDinh |

@@ -4,6 +4,12 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 1/1/2027
 
+### 23:00: sửa và hẹn đăng C5 "Remote khủng long"
+- Anh Cường phát hiện: lúc Út đưa khủng long qua tay Ba vẫn dính một cái remote. Đúng: quanh giây 1,9 tới 2,2 Út cầm hai remote. Lúc kiểm tôi chỉ xem cách nửa giây một khung nên bỏ sót.
+- Sửa không tốn credit: máy quay đứng yên nên xóa remote thừa bằng nền gối sofa, bỏ 3 khung, chỉnh màu mối ghép. Bản mới 10,6 giây.
+- Quy tắc mới: đoạn nào có đồ vật đổi tay thì phải soi từng khung, không lấy mẫu.
+- Hẹn Facebook 20:00 ngày 8/1, nhãn AI bật, quảng bá tắt. TikTok đăng tay cùng lúc.
+
 ### 22:45: clip C5 "Remote khủng long" (chờ duyệt)
 - Dùng 48 trong 50 credit miễn phí, còn 2. C4 dời sang tối 2/1.
 - Lượt 1: đoạn đổi đồ rất đạt, nhưng từ giây 3 tới 5,7 tay Ba mọc thêm một cái remote. Lượt 2: lấy khung sạch ở giây 2,7 làm ảnh mở đầu, làm tiếp 8 giây, ra đúng.
