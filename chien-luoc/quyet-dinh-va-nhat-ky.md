@@ -4,6 +4,12 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 1/1/2027
 
+### Sáng 1/1: làm theo nhóm 50 người theo dõi
+
+- Ý của chủ trang: chọn 50 người, ghé trong 2 tới 3 ngày, xem ai quay lại Trang thì chăm đều, rồi sang 50 người kế. Mục đích là giữ người theo dõi và có lượt xem, bình luận sớm khi ra bài mới.
+- Nhịp đang dùng: khoảng 20 người mỗi ngày (sáng 10, chiều 10), nhóm đầu đủ 50 vào sáng 3/1. Không chạy 50 người một ngày vì dễ bị Facebook coi là spam và khóa bình luận. Không xếp giờ để giấu Facebook.
+- Facebook cảnh báo là dừng ngay. Ngày 5/1 báo kết quả nhóm đầu.
+
 ### Sáng 1/1 (7:59): mười người theo dõi đầu tiên, và quyền tự bình luận
 
 - Đã ghé và bình luận ở trang mười người theo dõi mới nhất có bài công khai gần đây. Trang đã theo dõi sẵn tám người, theo dõi thêm hai.
