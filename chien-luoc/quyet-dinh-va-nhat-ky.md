@@ -4,6 +4,15 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 1/1/2027
 
+### 12:30: rà soát dạng bài đông bình luận trong nhóm, loạt "Vở của Út" (chờ duyệt)
+- 12:24 đăng ảnh "Tìm 3 điểm khác nhau" vào ĐỐ VUI, lên ngay, không phải chờ duyệt.
+- Quét 242 bài ở 6 nhóm (xếp theo bài nổi bật). Ngoài Hội Meme, 207 bài chỉ có 27 bài được từ 5 bình luận.
+- Dạng đông bình luận: thành ngữ dễ nhìn hình đoán (hai con trâu, 154), câu đố chữ viết tay trên giấy (146 và 51, Hội Meme), câu mẹo tên con thứ tư (70), chọn hoa theo số (57), chơi chữ (28), chia tiền vé số (19).
+- Dạng yếu: ghép chữ cái (cao nhất 18, đa số dưới 5), phép tính, video quay lại.
+- Rút ra: chữ to đọc 3 giây, trả lời bằng một câu ngắn, dễ tới mức ai cũng biết hoặc ai cũng có ý riêng.
+- Cách làm riêng: trang vở ô li, chữ và hình bút sáp của con nít, Út hỏi chuyện trong nhà. Ảnh ở `cho-duyet/vo-cua-ut/`, tấm A đến F.
+- Giới hạn: số liệu chụp một lúc, mỗi nhóm khoảng 40 bài; bình luận trong nhóm chưa chắc thành người theo dõi.
+
 ### Sáng 1/1 (9:15): người được ghé đã quay lại
 
 - Trong 10 người theo dõi ghé lúc 8 giờ, hai người đã qua bình luận ở video giao thừa chỉ sau khoảng một giờ. Đã thả cảm xúc và trả lời.
