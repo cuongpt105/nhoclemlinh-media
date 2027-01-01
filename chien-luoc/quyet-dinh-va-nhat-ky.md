@@ -4,7 +4,11 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 1/1/2027
 
-### 12:30: rà soát dạng bài đông bình luận trong nhóm, loạt "Vở của Út" (chờ duyệt)
+### Trưa 1/1: duyệt loạt "Vở của Út"
+- Anh Cường đồng ý đăng cả 6 ảnh. Lịch: 2/1 11:45 F vào ĐỐ VUI, 18:30 A vào Hài Bất Chấp, 19:20 B vào Hài Vui Cười; 3/1 cùng giờ D, C, E.
+- Chú thích lấy đúng câu hỏi trên ảnh. 4/1 19:10 so kết quả, làm tiếp kiểu tốt nhất.
+
+### 12:30: rà soát dạng bài đông bình luận trong nhóm, loạt "Vở của Út"
 - 12:24 đăng ảnh "Tìm 3 điểm khác nhau" vào ĐỐ VUI, lên ngay, không phải chờ duyệt.
 - Quét 242 bài ở 6 nhóm (xếp theo bài nổi bật). Ngoài Hội Meme, 207 bài chỉ có 27 bài được từ 5 bình luận.
 - Dạng đông bình luận: thành ngữ dễ nhìn hình đoán (hai con trâu, 154), câu đố chữ viết tay trên giấy (146 và 51, Hội Meme), câu mẹo tên con thứ tư (70), chọn hoa theo số (57), chơi chữ (28), chia tiền vé số (19).
