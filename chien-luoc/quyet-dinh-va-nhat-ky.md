@@ -4,6 +4,10 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 1/1/2027
 
+### Khuya 1/1: anh Cường duyệt ba ảnh khóa C4
+- Đồng ý dùng 36 credit miễn phí làm clip C4 lúc 22:46 ngày 2/1, hai đoạn 6 giây, A tới B rồi B tới C.
+- Thứ tự: làm đoạn 1, soi từng khung đoạn đưa hoa, đạt mới làm đoạn 2. Xong gửi anh duyệt rồi mới hẹn đăng.
+
 ### 23:25: đổi cách làm clip để không mất credit
 - Anh Cường nhắc: soi sau khi tạo thì credit đã mất, phải viết prompt cụ thể và đúng từng chi tiết từ đầu.
 - Lập `quy-trinh-viet-prompt.md`: bảng đồ vật theo từng mốc, đồ nằm sẵn đúng bên trong ảnh mở đầu, mỗi lượt một hành động, khóa cả khung đầu và khung cuối, anh xem ảnh khóa trước khi dùng credit.
