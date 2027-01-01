@@ -408,7 +408,7 @@ No dialogue, no music, no on-screen text.
 ```
 
 ## C4. Ba một bông, Mẹ một bó
-Viết lại 1/1/2027 theo `quy-trinh-viet-prompt.md`. Hai đoạn 6 giây, 36 credit, còn dư 14. Chỉ bấm khi anh Cường đã xem ba ảnh khóa.
+Viết lại 1/1/2027 theo `quy-trinh-viet-prompt.md`. Hai đoạn 6 giây, 36 credit, còn dư 14. Chỉ bấm khi anh Cường đã xem ba ảnh khóa: `cho-duyet/c4/C4-A.jpg`, `C4-B.jpg`, `C4-C.jpg` (vẽ 1/1, miễn phí). Dự án Flow mới: ebf66789-2e39-4107-ad31-49a409f13c0f, dự án cũ nặng nên hay treo.
 
 - **Logline**: Út chia hoa đầu năm rất công bằng: Ba một bông, Mẹ phần còn lại.
 - **Bảng đồ vật**
@@ -427,8 +427,8 @@ First image is the start frame, second image is the end frame. 6 seconds, 9:16, 
 One action only: the toddler gives the single white daisy to the father.
 Hands at the start: the toddler holds exactly one white daisy in the hand on the left side of the picture, next to the father, and the bunch of pink flowers in the hand on the right side, next to the mother. Father and mother have empty hands.
 Action: the toddler stretches the hand on the left side of the picture toward the father. The father opens his hand, closes his fingers on the stem, and only then the toddler lets go. The father lifts the one daisy to his chest, very touched, big smile.
-The other hand of the toddler keeps the pink bunch still against the chest the whole time. The mother keeps her hands on her knees.
-Eyes: the toddler and the mother look at the white daisy, then at the face of the father. The father looks at the daisy.
+After letting go, that empty hand of the toddler rests on the knee of the father. The other hand keeps the pink bunch still the whole time. The mother keeps her hands on her knees.
+Eyes: the toddler and the mother look at the face of the father the whole time. The father looks at the daisy.
 The daisy is visible at every moment and never goes behind anything.
 Sound: soft cloth rustle, light stem rustle, a happy little gasp. No dialogue, no voices, no music, no text. Lips closed.
 ```
@@ -436,10 +436,11 @@ Sound: soft cloth rustle, light stem rustle, a happy little gasp. No dialogue, n
 ```
 First image is the start frame, second image is the end frame. 6 seconds, 9:16, 720p, one continuous static shot, the camera does not move.
 One action only: the toddler gives the whole pink bunch to the mother.
-Hands at the start: the father holds exactly one white daisy. The toddler holds the bunch of pink flowers in the hand on the right side of the picture, next to the mother. The hand of the toddler on the left side is empty and stays on the knee. The mother has empty hands.
+Hands at the start: the father holds exactly one white daisy. The toddler holds the bunch of pink flowers in the hand on the right side of the picture, next to the mother. The hand of the toddler on the left side is empty and stays on the knee of the father. The mother has empty hands.
 Action: the toddler pushes the pink bunch toward the mother. She takes the paper wrap with both hands and only then the toddler lets go. She hugs the bunch, delighted.
-The father keeps holding his one daisy still. His smile slowly fades while he looks at the big bunch, then down at his one daisy.
-Eyes: the toddler looks at the mother. The mother looks at the bunch. The father looks at the bunch, then at his daisy.
+The father keeps holding his one daisy still. His smile slowly fades into a funny disappointed face while he looks at the big bunch.
+After letting go, the toddler puts that hand on the own knee.
+Eyes: the toddler looks at the mother while giving, then turns to the face of the father with a proud smile. The mother looks at the bunch. The father looks at the bunch in the arms of the mother.
 Sound: paper wrap crackling, a delighted gasp, one slow deflating sigh at the end. No dialogue, no voices, no music, no text. Lips closed.
 ```
 - **Caption**:

@@ -4,6 +4,11 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 1/1/2027
 
+### 23:25: đổi cách làm clip để không mất credit
+- Anh Cường nhắc: soi sau khi tạo thì credit đã mất, phải viết prompt cụ thể và đúng từng chi tiết từ đầu.
+- Lập `quy-trinh-viet-prompt.md`: bảng đồ vật theo từng mốc, đồ nằm sẵn đúng bên trong ảnh mở đầu, mỗi lượt một hành động, khóa cả khung đầu và khung cuối, anh xem ảnh khóa trước khi dùng credit.
+- Áp dụng ngay cho C4: viết lại thành hai đoạn 6 giây (36 credit, dư 14), vẽ xong ba ảnh khóa A, B, C.
+
 ### 23:00: sửa và hẹn đăng C5 "Remote khủng long"
 - Anh Cường phát hiện: lúc Út đưa khủng long qua tay Ba vẫn dính một cái remote. Đúng: quanh giây 1,9 tới 2,2 Út cầm hai remote. Lúc kiểm tôi chỉ xem cách nửa giây một khung nên bỏ sót.
 - Sửa không tốn credit: máy quay đứng yên nên xóa remote thừa bằng nền gối sofa, bỏ 3 khung, chỉnh màu mối ghép. Bản mới 10,6 giây.
