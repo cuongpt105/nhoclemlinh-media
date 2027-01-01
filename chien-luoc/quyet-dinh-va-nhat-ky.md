@@ -4,6 +4,12 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 1/1/2027
 
+### Sáng 1/1 (7:08): trả lời bình luận mới
+
+- Chủ trang duyệt mười câu, gửi đủ: bốn người ở video giao thừa, ba người ở Reel "Ba ngủ gật" bị sót từ 30/12, VIVU TOUR BẢN ĐỊA trên trang của họ, hai người trên TikTok.
+- Cách rà không sót: mở Meta Business Suite, Hộp thư, mục "Bình luận trên Facebook", bài nào in đậm là còn bình luận chưa xem. TikTok xem ở tiktokstudio/comment.
+- Video giao thừa sau bảy giờ: hơn 100 lượt xem, 5 cảm xúc, 4 người bình luận trên Facebook.
+
 ### 0:00: video giao thừa lên sóng
 
 - Facebook: https://www.facebook.com/reel/1179503794785384, lên đúng 0:00, nhãn "Nội dung AI" hiện rõ, đã bình luận gắn thẻ người theo dõi một lần. Trang có 500 người theo dõi.
