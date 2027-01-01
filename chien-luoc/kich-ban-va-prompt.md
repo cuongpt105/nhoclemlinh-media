@@ -408,35 +408,43 @@ No dialogue, no music, no on-screen text.
 ```
 
 ## C4. Ba một bông, Mẹ một bó
+Viết lại 1/1/2027 theo `quy-trinh-viet-prompt.md`. Hai đoạn 6 giây, 36 credit, còn dư 14. Chỉ bấm khi anh Cường đã xem ba ảnh khóa.
+
 - **Logline**: Út chia hoa đầu năm rất công bằng: Ba một bông, Mẹ phần còn lại.
-- **Ảnh mở đầu**: ảnh (4), nguyên trạng.
-- **Khung cuối**: không dùng.
-- **Prompt**:
+- **Bảng đồ vật**
+
+| Mốc | Tay Ba (trái khung) | Tay Út gần Ba | Tay Út gần Mẹ | Tay Mẹ (phải khung) |
+|---|---|---|---|---|
+| Ảnh A, 0 giây | trống | 1 bông trắng | bó hồng | trống |
+| Ảnh B, 6 giây | 1 bông trắng | trống | bó hồng | trống |
+| Ảnh C, 12 giây | 1 bông trắng | trống | trống | bó hồng |
+
+Không món nào đổi tay trong cùng một người.
+
+- **Đoạn 1 (A tới B, 6 giây)**
 ```
-Use this image as the starting frame. One continuous static shot, no cuts.
-[0-3s] The toddler pulls one single flower out of the bunch and gives it to the father. He grins proudly at the mother.
-[3-6s] The toddler turns and gives the whole remaining bunch to the mother with both hands. She hugs the flowers, delighted.
-[6-8s] The father looks at his one flower, then at her big bunch. His grin fades and he slowly looks at the camera. Hold.
-Only these three people appear. Lips never move as if talking.
-Sound design: flower stems rustling, a soft happy gasp, one slow deflating sigh.
-No dialogue, no music, no on-screen text.
+First image is the start frame, second image is the end frame. 6 seconds, 9:16, 720p, one continuous static shot, the camera does not move.
+One action only: the toddler gives the single white daisy to the father.
+Hands at the start: the toddler holds exactly one white daisy in the hand on the left side of the picture, next to the father, and the bunch of pink flowers in the hand on the right side, next to the mother. Father and mother have empty hands.
+Action: the toddler stretches the hand on the left side of the picture toward the father. The father opens his hand, closes his fingers on the stem, and only then the toddler lets go. The father lifts the one daisy to his chest, very touched, big smile.
+The other hand of the toddler keeps the pink bunch still against the chest the whole time. The mother keeps her hands on her knees.
+Eyes: the toddler and the mother look at the white daisy, then at the face of the father. The father looks at the daisy.
+The daisy is visible at every moment and never goes behind anything.
+Sound: soft cloth rustle, light stem rustle, a happy little gasp. No dialogue, no voices, no music, no text. Lips closed.
 ```
-- **Kiểm trước khi gửi chủ trang**:
-  - Cả ba gương mặt giữ nguyên; không ai bị đổi chỗ hay biến thành người khác khi Út xoay người.
-  - Nhìn thấy rõ "một bông" trong tay Ba và "cả bó" trong tay Mẹ ở khung cuối.
-  - Nụ cười của Ba tắt dần trước khi nhìn ống kính (đây là cú chốt, phải kéo dài ít nhất nửa giây).
-- **Caption** (đăng 3/1):
+- **Đoạn 2 (B tới C, 6 giây)**
+```
+First image is the start frame, second image is the end frame. 6 seconds, 9:16, 720p, one continuous static shot, the camera does not move.
+One action only: the toddler gives the whole pink bunch to the mother.
+Hands at the start: the father holds exactly one white daisy. The toddler holds the bunch of pink flowers in the hand on the right side of the picture, next to the mother. The hand of the toddler on the left side is empty and stays on the knee. The mother has empty hands.
+Action: the toddler pushes the pink bunch toward the mother. She takes the paper wrap with both hands and only then the toddler lets go. She hugs the bunch, delighted.
+The father keeps holding his one daisy still. His smile slowly fades while he looks at the big bunch, then down at his one daisy.
+Eyes: the toddler looks at the mother. The mother looks at the bunch. The father looks at the bunch, then at his daisy.
+Sound: paper wrap crackling, a delighted gasp, one slow deflating sigh at the end. No dialogue, no voices, no music, no text. Lips closed.
+```
+- **Caption**:
   Con chia hoa đầu năm rất công bằng: Ba một bông, Mẹ phần còn lại. Ở nhà cô chú, ai mới là nóc nhà vậy ạ?
   #NhocLemLinh #nocnha #haigiadinh
-- **Bản 4 giây**:
-```
-Use this image as the starting frame. One continuous static shot, no cuts.
-[0-2s] The father holds out both hands for the flowers. The toddler turns and gives the whole bunch to the mother.
-[2-4s] She hugs the flowers. The father looks at his empty hands, then at the camera. Hold.
-Only these three people appear.
-Sound design: flower stems rustling, one slow sigh.
-No dialogue, no music, no on-screen text.
-```
 
 ## C5. Remote khủng long
 - **Logline**: Ba coi ti vi mê tới mức bị đổi cái remote lấy con khủng long mà vẫn giơ lên bấm.
