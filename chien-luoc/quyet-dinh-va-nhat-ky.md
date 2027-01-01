@@ -4,6 +4,11 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 1/1/2027
 
+### Sáng 1/1 (9:15): người được ghé đã quay lại
+
+- Trong 10 người theo dõi ghé lúc 8 giờ, hai người đã qua bình luận ở video giao thừa chỉ sau khoảng một giờ. Đã thả cảm xúc và trả lời.
+- **Quy tắc mới của chủ trang:** khi trả lời bình luận trên Trang thì thả thích hoặc tim cho bình luận đó trước, rồi mới viết trả lời. Đã làm bù cho ba Reel gần nhất.
+
 ### Sáng 1/1: làm theo nhóm 50 người theo dõi
 
 - Ý của chủ trang: chọn 50 người, ghé trong 2 tới 3 ngày, xem ai quay lại Trang thì chăm đều, rồi sang 50 người kế. Mục đích là giữ người theo dõi và có lượt xem, bình luận sớm khi ra bài mới.
