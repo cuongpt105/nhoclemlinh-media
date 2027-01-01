@@ -4,6 +4,11 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 1/1/2027
 
+### 21:30: trả lời bình luận Reel 28 và ghé lại
+- Reel "Ba mua, con tặng" sau 1,5 tiếng có 6 người bình luận. Đã thích rồi trả lời đủ. Các Reel từ 29/12 không còn bình luận nào chưa trả lời.
+- Ghé trang 4 người trong số đó, mỗi người một bình luận; một trang không mở bình luận.
+- Một người được ghé lúc 17:45 đã quay lại bình luận Reel tối.
+
 ### 20:00: Reel 28 "Ba mua, con tặng"
 - Facebook: đã lên, có nhãn AI, gắn @người theo dõi lúc 20:08. `https://www.facebook.com/reel/1164353952865504`
 - TikTok: đăng 20:09, nhãn AI bật, để "Mọi người".
