@@ -4,6 +4,14 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 1/1/2027
 
+### 22:45: clip C5 "Remote khủng long" (chờ duyệt)
+- Dùng 48 trong 50 credit miễn phí, còn 2. C4 dời sang tối 2/1.
+- Lượt 1: đoạn đổi đồ rất đạt, nhưng từ giây 3 tới 5,7 tay Ba mọc thêm một cái remote. Lượt 2: lấy khung sạch ở giây 2,7 làm ảnh mở đầu, làm tiếp 8 giây, ra đúng.
+- Ghép: 10,7 giây diễn thật, không đứng hình. Tiếng khoảng -22 LUFS, chỉ có tiếng "hừm", không có lời. Tiếng rút remote là tiếng ghép thêm.
+- Mẹo giữ lại: clip hỏng ở giữa thì cắt ở khung sạch cuối cùng rồi làm tiếp từ khung đó, vừa sửa lỗi vừa được clip dài hơn 10 giây.
+- C4 dùng lại bối cảnh bó hoa của Reel 28 vừa đăng, nên đăng cách xa vài ngày.
+- File: `cho-duyet/kich-cam-c5-remote-khung-long.mp4`.
+
 ### 21:30: trả lời bình luận Reel 28 và ghé lại
 - Reel "Ba mua, con tặng" sau 1,5 tiếng có 6 người bình luận. Đã thích rồi trả lời đủ. Các Reel từ 29/12 không còn bình luận nào chưa trả lời.
 - Ghé trang 4 người trong số đó, mỗi người một bình luận; một trang không mở bình luận.
