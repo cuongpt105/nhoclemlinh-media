@@ -4,6 +4,12 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 1/1/2027
 
+### Sáng 1/1 (8:10): mười người theo dõi đầu tiên, và quyền tự bình luận
+
+- Đã ghé và bình luận ở trang mười người theo dõi mới nhất có bài công khai gần đây. Trang đã theo dõi sẵn tám người, theo dõi thêm hai.
+- **Quy tắc mới của chủ trang (1/1):** bình luận (trả lời, ghé trang, người theo dõi) tự soạn và tự gửi, không cần hỏi trước, báo lại sau. Clip và bài đăng mới vẫn phải chờ duyệt.
+- Vẫn hỏi trước khi: người ta phàn nàn hoặc chê, chuyện nhạy cảm, hỏi về người thật trong nhà, mời mua bán hợp tác, hoặc không chắc cách xưng hô với người nhà.
+
 ### Sáng 1/1 (7:50): giữ người theo dõi
 
 - Ghé lại trang năm người đã bình luận, mỗi người một bình luận, đã lên đủ.
