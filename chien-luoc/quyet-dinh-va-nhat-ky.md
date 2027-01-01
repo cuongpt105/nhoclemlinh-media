@@ -4,6 +4,12 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 1/1/2027
 
+### Sáng 1/1 (7:50): giữ người theo dõi
+
+- Ghé lại trang năm người đã bình luận, mỗi người một bình luận, đã lên đủ.
+- Số liệu Facebook: ba ngày 29 tới 31/12 có 5 người theo dõi mới, 8 người bỏ theo dõi, còn 500. Mức bỏ theo dõi 2 tới 4 người mỗi ngày không khác trước. Phần giảm chính là người mới: từ 20 tới 49 người mỗi ngày (20 tới 25/12) còn 0 tới 3.
+- Chủ trang giao thêm: mỗi ngày ghé 10 người theo dõi mới nhất, xem và bình luận. Lịch hằng ngày 6:30 từ 2/1 tới 8/1, soạn rồi chờ duyệt. Ngày 8/1 tổng kết xem có ích không.
+
 ### Sáng 1/1 (7:08): trả lời bình luận mới
 
 - Chủ trang duyệt mười câu, gửi đủ: bốn người ở video giao thừa, ba người ở Reel "Ba ngủ gật" bị sót từ 30/12, VIVU TOUR BẢN ĐỊA trên trang của họ, hai người trên TikTok.
