@@ -4,6 +4,10 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 1/1/2027
 
+### 17:45: ghé thêm 10 người theo dõi
+- Nhóm 50 người đầu: đã ghé 25. Mỗi người một bình luận riêng theo đúng bài họ đăng. Facebook không cảnh báo.
+- Bỏ qua 5 trang không hợp (không có bài gần đây, chỉ chia sẻ lại, tiếng nước ngoài, bán hướng dẫn xây kênh).
+
 ### 17:33: ảnh chế "Giữ bí mật" vào Hài Bất Chấp
 - Lên ngay, không chờ duyệt, sau một phút vẫn còn.
 - Ảnh đố trưa nay ở ĐỐ VUI sau 5 tiếng: 1 bình luận (giải đúng cả 3 chỗ), chưa có lượt thích. Đã thích và trả lời.
