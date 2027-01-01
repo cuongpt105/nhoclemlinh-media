@@ -4,6 +4,11 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 1/1/2027
 
+### 20:00: Reel 28 "Ba mua, con tặng"
+- Facebook: đã lên, có nhãn AI, gắn @người theo dõi lúc 20:08. `https://www.facebook.com/reel/1164353952865504`
+- TikTok: đăng 20:09, nhãn AI bật, để "Mọi người".
+- Người theo dõi 500. Lượt xem lúc 20:07: Ba ngủ gật 504, Ra-đa bánh 382, Chúc năm mới 322. TikTok: hai clip gần nhất (Ra-đa bánh, Chúc năm mới) mỗi clip 6 lượt xem, các clip tải trưa 31/12 được 113 tới 158.
+
 ### 19:30: chia sẻ Ra-đa bánh vào Hài Vui Cười bị từ chối
 - Đăng lúc 19:33, trong vòng một phút đã nằm ở mục "Bị từ chối". Không đăng lại. Bài ảnh ngày 31/12 và Reel 27 ngày 29/12 trong nhóm vẫn còn.
 - Đếm 6 bài của Trang còn hiện ở 3 nhóm: chữ 0 bình luận; ảnh 0 và 0; ảnh chế 0 (mới 2 tiếng); chia sẻ Reel 27 là 0 sau 3 ngày; ảnh đố tìm điểm khác 1 người bình luận.
