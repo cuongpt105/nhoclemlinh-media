@@ -4,6 +4,12 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 1/1/2027
 
+### 19:30: chia sẻ Ra-đa bánh vào Hài Vui Cười bị từ chối
+- Đăng lúc 19:33, trong vòng một phút đã nằm ở mục "Bị từ chối". Không đăng lại. Bài ảnh ngày 31/12 và Reel 27 ngày 29/12 trong nhóm vẫn còn.
+- Đếm 6 bài của Trang còn hiện ở 3 nhóm: chữ 0 bình luận; ảnh 0 và 0; ảnh chế 0 (mới 2 tiếng); chia sẻ Reel 27 là 0 sau 3 ngày; ảnh đố tìm điểm khác 1 người bình luận.
+- Kết luận: ngừng chia sẻ Reel vào nhóm. Chỉ còn thử loạt "Vở của Út" 2/1 và 3/1; nếu 6 ảnh đó cũng gần như không ai bình luận thì bỏ đăng bài nhóm, dồn sức cho Reel và người quen của Trang.
+- Lượt 2/1: bài nhóm đã duyệt và đặt giờ. 5 bình luận trong nhóm làm cùng lượt 11:45 ngày 2/1, vào bài đang đông người.
+
 ### 17:45: ghé thêm 10 người theo dõi
 - Nhóm 50 người đầu: đã ghé 25. Mỗi người một bình luận riêng theo đúng bài họ đăng. Facebook không cảnh báo.
 - Bỏ qua 5 trang không hợp (không có bài gần đây, chỉ chia sẻ lại, tiếng nước ngoài, bán hướng dẫn xây kênh).
