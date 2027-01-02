@@ -4,6 +4,8 @@ File này ghi các quyết định đã chốt và những điều đã kiểm t
 
 ## 2/1/2027
 
+- **Mời theo dõi:** anh đã mời những người thả cảm xúc. Mốc trước khi mời: 504 follow. Sáng 3/1 so lại.
+
 - **Chủ trang báo:** video pháo hoa (`/reel/1179503794785384`) được anh chạy quảng cáo 2 ngày. **Không tính lượt xem video này vào KPI.**
 - Sáng (khoảng 6:30-7:15): trả lời 19 bình luận (17 ở video pháo hoa, 2 ở hai Reel khác), ghé bình luận trang 10 người vừa bình luận. Còn 7 người bình luận mới chưa ghé. 10 người theo dõi buổi sáng chưa làm.
 - Số theo dõi (Windsor, bản lưu): 29/12 507, 30/12 506, 31/12 504, 1/1 505, 2/1 504. Gần như đứng yên.
