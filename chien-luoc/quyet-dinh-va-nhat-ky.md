@@ -413,3 +413,7 @@ Chủ trang cho phép chia sẻ Reel của Trang vào các nhóm hài anh đã t
 ## 2/1/2027 11:45 tới 12:00
 - Đã đăng ảnh F vào nhóm ĐỐ VUI, đã thấy ở mục Đã đăng. Việc 2/1 11:45 xong, không đăng lại.
 - Chủ trang muốn clip Út nhảy với khỉ đột. Flow còn 2 credit; đã dựng ảnh mở đầu (miễn phí), chờ duyệt. Xem LICH.md.
+
+## 2/1/2027 17:30
+- Ghé thêm 10 người, đã gửi đủ 10 bình luận, Facebook không cảnh báo. Nhóm 50 người đầu: 46 người đã ghé. Danh sách ở Sheet riêng (link trong LICH.md).
+- Theo thông báo của Trang: 4 người từng được ghé đã quay lại (thích, bình luận, thả cảm xúc hoặc nhắn).
