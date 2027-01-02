@@ -417,3 +417,7 @@ Chủ trang cho phép chia sẻ Reel của Trang vào các nhóm hài anh đã t
 ## 2/1/2027 17:30
 - Ghé thêm 10 người, đã gửi đủ 10 bình luận, Facebook không cảnh báo. Nhóm 50 người đầu: 46 người đã ghé. Danh sách ở Sheet riêng (link trong LICH.md).
 - Theo thông báo của Trang: 4 người từng được ghé đã quay lại (thích, bình luận, thả cảm xúc hoặc nhắn).
+
+## 2/1/2027 18:30
+- Đã đăng ảnh A vào Hài Bất Chấp, đã thấy ở mục Đã đăng (3 bài). Việc xong, không đăng lại. Lúc kiểm sau khi đăng chưa có bình luận.
+- Ảnh F buổi trưa ở ĐỐ VUI: có 1 bình luận, đã thích rồi trả lời.
