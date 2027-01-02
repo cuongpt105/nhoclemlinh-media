@@ -18,20 +18,11 @@
 - Không mua follow, không spam, không né phát hiện. Facebook cảnh báo thì dừng ngay.
 - Flow: chỉ dùng credit miễn phí, không mua, không chọn Always approve. Dự án đang dùng: https://flow.google.com/project/ebf66789-2e39-4107-ad31-49a409f13c0f
 
-## Cần chủ trang đính kèm vào phiên mới
-- `da-ghe.tsv` (danh sách người đã ghé, không để trên GitHub vì repo công khai).
+## Danh sách người đã ghé
+Không cần chủ trang đính kèm. Bảng riêng tư: https://claude.ai/artifact/RGeXC6oqZLzy5seZqSqfSQ (trống thì dựng lại từ nhật ký hoạt động của Trang, xem `LICH.md`). Không chép tên lên repo.
 
-## Lịch còn lại (đặt lại ở phiên mới, xóa lịch của phiên cũ)
-Liệt kê lịch cũ bằng công cụ danh sách tác vụ, mở hết các trang, rồi tạo lại đúng giờ và nội dung.
-
-| Khi nào | Việc |
-|---|---|
-| Mỗi sáng 3/1 tới 8/1, 6:30 | Bình luận mới, ghé người bình luận, 10 người theo dõi |
-| 2/1: 11:45, 17:30, 18:30, 19:20, 20:05, 22:46 | Ảnh F, 10 người, ảnh A, ảnh B, gắn thẻ C2 + TikTok, làm clip C4 |
-| 3/1: 10:00, 11:45, 17:30, 18:30, 19:20 | Rà tên bài cảm ơn, ảnh D, ghé lại nhóm 50, ảnh C, ảnh E |
-| 4/1: 19:10, 20:05 | So kết quả ảnh "Vở của Út", gắn thẻ Reel 25 + TikTok |
-| 5/1 17:30 | Kết quả nhóm 50 người đầu |
-| 6/1, 7/1, 8/1, 10/1: 20:05 | Gắn thẻ Reel mới + TikTok |
+## Lịch còn lại
+Chi tiết đủ để đặt lại nằm trong `LICH.md`. Phiên đang giữ lịch đã đặt ngày 2/1; mở phiên khác thì đặt lại theo file đó rồi xóa lịch cũ.
 
 Bài đã hẹn trên Trang vẫn tự đăng dù đổi phiên: 2/1 12:00 và 20:00, 3/1, 4/1, 5/1, 6/1, 7/1, 8/1, 10/1 lúc 20:00, và bài chữ 11/1, 15/1.
 
