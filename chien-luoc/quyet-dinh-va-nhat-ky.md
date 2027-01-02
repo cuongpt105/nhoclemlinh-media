@@ -404,3 +404,8 @@ Chủ trang cho phép chia sẻ Reel của Trang vào các nhóm hài anh đã t
 
 - (Đã trả lời 29/12: chủ trang tự bật nhãn AI mỗi lần đăng.)
 - Các tác vụ hẹn giờ đăng bài đang gắn với laptop cá nhân; laptop tắt lúc đến giờ thì việc đăng có thể bị hoãn tới khi laptop bật lại.
+
+## 2/1/2027 khoảng 9:50: nối Chrome, dựng lại danh sách đã ghé
+- Chủ trang đã nối Claude in Chrome. Trang đang 528 người theo dõi.
+- Dựng lại bảng riêng tư từ nhật ký hoạt động (https://www.facebook.com/me/allactivity?category_key=COMMENTSCLUSTER): 36 người, gồm 26 người ngày 1/1 và 10 người ngày 2/1. Không ghi tên ở đây.
+- Chrome lúc này chụp màn hình bị quá giờ; đọc chữ trên trang (get_page_text, find) vẫn được.
