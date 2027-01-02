@@ -58,3 +58,10 @@ Riêng 8/1 thêm tổng kết tuần: theo dõi mới và bỏ theo dõi mỗi n
 | 3/1 17:30 | Ghé lại tối đa 10 người trong nhóm 50 đầu đã quay lại Trang và có bài mới |
 | 4/1 19:10 | So thích và bình luận 6 ảnh Vở của Út ở 3 nhóm với bài nhóm trước, xem follow mới (Windsor), nói dạng nào giữ hay bỏ; làm thêm ảnh kiểu tốt nhất vào cho-duyet/, chờ duyệt |
 | 5/1 17:30 | Kết quả nhóm 50 đầu (ghé 1/1 tới 3/1): bao nhiêu người quay lại, bỏ theo dõi, lượt xem giờ đầu các Reel 1/1, 2/1, 4/1 so với trước; lập danh sách người hay qua lại; có nên giữ nhịp (khoảng 20 lượt mỗi ngày tính cả người quen) |
+
+## Clip Út nhảy với khỉ đột (chủ trang yêu cầu trưa 2/1)
+- Mẫu tham khảo: https://www.facebook.com/reel/1955000072528898 (14 giây, người đàn ông nhảy đối mặt khỉ đột trong vườn thú). Làm bản riêng cùng kiểu, không lấy hình hay tiếng của người ta.
+- Ảnh mở đầu: `cho-duyet/khi-dot-khung-dau.png` (bản gốc độ phân giải cao tên Boy dancing near gorilla trong thư viện Flow). Chờ chủ trang duyệt rồi mới dùng credit.
+- Credit Flow mới về lúc 22:40. Đã duyệt thì làm tối 2/1 thay cho C4 (C4 dời sang 22:46 ngày 3/1). Chưa duyệt thì làm C4 như lịch.
+- Omni 1.2 Flash 720p, 10 giây (30 credit), 9:16, khung đầu là ảnh trên, máy quay đứng yên.
+- Prompt: 10 seconds, vertical 9:16, one locked-off camera shot starting from the attached image. The gorilla stays on the LEFT side and the boy on the RIGHT side of the picture, about one metre apart, never touching, facing each other the whole time. One continuous dance-off: seconds 0 to 3 the boy bounces and bends his knees side to side with both arms up while the gorilla watches; seconds 3 to 6 the gorilla starts swaying its shoulders and stepping in place to the same beat; seconds 6 to 10 both dance together, the gorilla taps its chest twice, the boy wiggles his hips and laughs. Upbeat funny dance music with a clear beat, the boy giggling, soft zoo birds. No speech, no text, no other people, nothing new appears.
