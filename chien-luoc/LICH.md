@@ -53,7 +53,7 @@ Riêng 8/1 thêm tổng kết tuần: theo dõi mới và bỏ theo dõi mỗi n
 | Khi nào | Việc |
 |---|---|
 | 2/1 17:30 | Ghé 10 người kế để nhóm 50 đầu được khoảng 45 |
-| 2/1 22:46 | Làm clip C4 Ba một bông, Mẹ một bó bằng Flow (dự án trong BAN-GIAO.md), ảnh mở đầu C4-chia-hoa-mo-dau.jpg đã có trong dự án: Út đưa Ba một bông trắng, đưa Mẹ cả bó. Chỉ dùng 50 credit miễn phí, không mua, không chọn Always approve. Đọc `quy-trinh-viet-prompt.md` trước. Ít nhất 10 giây: làm 8 giây, soi từng khung, lấy khung sạch làm đầu đoạn nối. Nếu số liệu cho thấy video có thoại hơn hẳn và chủ trang đã đồng ý đổi hướng thì làm theo hướng mới. Lọc ồn, kiểm tiếng, đẩy vào cho-duyet/, chờ duyệt |
+| 3/1 22:46 | Làm clip C4 Ba một bông, Mẹ một bó bằng Flow (dự án trong BAN-GIAO.md), ảnh mở đầu C4-chia-hoa-mo-dau.jpg đã có trong dự án: Út đưa Ba một bông trắng, đưa Mẹ cả bó. Chỉ dùng 50 credit miễn phí, không mua, không chọn Always approve. Đọc `quy-trinh-viet-prompt.md` trước. Ít nhất 10 giây: làm 8 giây, soi từng khung, lấy khung sạch làm đầu đoạn nối. Nếu số liệu cho thấy video có thoại hơn hẳn và chủ trang đã đồng ý đổi hướng thì làm theo hướng mới. Lọc ồn, kiểm tiếng, đẩy vào cho-duyet/, chờ duyệt |
 | 3/1 10:00 | Rà tên trong bài cảm ơn đã hẹn 20:00: ai hay bình luận từ 29/12 mà chưa có tên. Cần thêm thì gửi bản mới chờ duyệt, không trả lời thì giữ bản cũ |
 | 3/1 17:30 | Ghé lại tối đa 10 người trong nhóm 50 đầu đã quay lại Trang và có bài mới |
 | 4/1 19:10 | So thích và bình luận 6 ảnh Vở của Út ở 3 nhóm với bài nhóm trước, xem follow mới (Windsor), nói dạng nào giữ hay bỏ; làm thêm ảnh kiểu tốt nhất vào cho-duyet/, chờ duyệt |
@@ -61,7 +61,7 @@ Riêng 8/1 thêm tổng kết tuần: theo dõi mới và bỏ theo dõi mỗi n
 
 ## Clip Út nhảy với khỉ đột (chủ trang yêu cầu trưa 2/1)
 - Mẫu tham khảo: https://www.facebook.com/reel/1955000072528898 (14 giây, người đàn ông nhảy đối mặt khỉ đột trong vườn thú). Làm bản riêng cùng kiểu, không lấy hình hay tiếng của người ta.
-- Ảnh mở đầu: `cho-duyet/khi-dot-khung-dau.png` (bản gốc độ phân giải cao tên Boy dancing near gorilla trong thư viện Flow). Chờ chủ trang duyệt rồi mới dùng credit.
-- Credit Flow mới về lúc 22:40. Đã duyệt thì làm tối 2/1 thay cho C4 (C4 dời sang 22:46 ngày 3/1). Chưa duyệt thì làm C4 như lịch.
+- Ảnh mở đầu: `cho-duyet/khi-dot-khung-dau.png` (bản gốc độ phân giải cao tên Boy dancing near gorilla trong thư viện Flow). Chủ trang đã duyệt ảnh trưa 2/1.
+- Credit Flow mới về lúc 22:40. Làm lúc 22:46 tối 2/1 (C4 dời sang 22:46 ngày 3/1). Xong đẩy vào cho-duyet/ và gửi chủ trang duyệt, chưa đăng.
 - Omni 1.2 Flash 720p, 10 giây (30 credit), 9:16, khung đầu là ảnh trên, máy quay đứng yên.
 - Prompt: 10 seconds, vertical 9:16, one locked-off camera shot starting from the attached image. The gorilla stays on the LEFT side and the boy on the RIGHT side of the picture, about one metre apart, never touching, facing each other the whole time. One continuous dance-off: seconds 0 to 3 the boy bounces and bends his knees side to side with both arms up while the gorilla watches; seconds 3 to 6 the gorilla starts swaying its shoulders and stepping in place to the same beat; seconds 6 to 10 both dance together, the gorilla taps its chest twice, the boy wiggles his hips and laughs. Upbeat funny dance music with a clear beat, the boy giggling, soft zoo birds. No speech, no text, no other people, nothing new appears.
