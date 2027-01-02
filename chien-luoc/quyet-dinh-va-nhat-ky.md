@@ -2,6 +2,15 @@
 
 File này ghi các quyết định đã chốt và những điều đã kiểm tận tay, để phiên làm việc sau đọc là biết đang ở đâu. Mục mới nhất nằm trên cùng.
 
+## 2/1/2027
+
+- **Chủ trang báo:** video pháo hoa (`/reel/1179503794785384`) được anh chạy quảng cáo 2 ngày. **Không tính lượt xem video này vào KPI.**
+- Sáng (khoảng 6:30-7:15): trả lời 19 bình luận (17 ở video pháo hoa, 2 ở hai Reel khác), ghé bình luận trang 10 người vừa bình luận. Còn 7 người bình luận mới chưa ghé. 10 người theo dõi buổi sáng chưa làm.
+- Số theo dõi (Windsor, bản lưu): 29/12 507, 30/12 506, 31/12 504, 1/1 505, 2/1 504. Gần như đứng yên.
+- Lượt xem sáng 2/1: Reel 28 376 (sau khoảng 11 giờ), Ra-đa bánh 401, Ba ngủ gật 512, Reel 27 1,6K. Pháo hoa 1K (có quảng cáo, không tính).
+- **Sửa nhận định hôm 1/1:** "video có thoại tốt gấp khoảng 3 lần" chưa đủ căn cứ. Reel 28 (có thoại) đang thấp hơn video không lời cũ hơn; các video được so chưa cùng tuổi.
+- Facebook trên Chrome hay đứng khi chạy đoạn mã dài trên trang cá nhân: gỡ thẻ video, cuộn từng đoạn ngắn và chụp màn hình thì chạy được.
+
 ## 1/1/2027
 
 ### Khuya 1/1: anh Cường duyệt ba ảnh khóa C4
